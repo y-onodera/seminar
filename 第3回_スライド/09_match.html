@@ -1,6 +1,6 @@
 <!doctype html>
 <html lang="ja"><head><meta charset="utf-8">
-<title>07 ② 費用・収益の計上 | リース仕訳セミナー</title>
+<title>09 ③ 他システムの仕訳との同期：支払のたびに照合する | リース仕訳セミナー</title>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@400;500;700&amp;display=swap">
 <style>
 * { margin: 0; }
@@ -21,7 +21,7 @@ x-shape[kind="arrow-down"] { clip-path: polygon(30% 0, 70% 0, 70% 60%, 100% 60%,
 .nav a:hover { background: #3C4447; }
 .nav .off { color: #5E6A6F; padding: 6px 16px; border: 1px solid #3C4447; border-radius: 8px; }
 </style>
-<style>body { counter-reset: page 6; }
+<style>body { counter-reset: page 8; }
 body { font-family: 'Noto Sans JP', 'Yu Gothic', Meiryo, Arial, sans-serif; color: #1E292E; }
 
 section { counter-increment: page; background: #F7F8F6; padding: 128px 128px 160px; display: flex; flex-direction: column; gap: 20px; }
@@ -119,23 +119,22 @@ h2 { font-size: 48px; font-weight: 700; color: #16343A; line-height: 1.2; }
 </style>
 </head><body>
 <div class="stage">
-<section id="pl" class="l1">
-<p class="eyebrow">1 リースの仕訳の要件｜② 費用・収益の計上</p>
-<h2>② 費用・収益の計上</h2>
-<p class="lead">減価償却費は第1回と同じく計上する。リースでは、支払利息と、使用権資産を計上しないリースの費用が加わる</p>
-<table class="tbl lg">
-<tr class="hd"><th style="width:30%">勘定</th><th style="width:34%">計上の時期</th><th style="width:36%">計上の単位</th></tr>
-<tr class="r2"><td>減価償却費</td><td>毎期くり返し</td><td>第1回と同じ（資産の種類・用途・セグメント）</td></tr>
-<tr class="r2"><td>支払利息</td><td>支払に合わせて、または月末などの決まった時期</td><td>減価償却費と同じセグメント、または会社全体</td></tr>
-<tr class="r2"><td>短期リース・少額リースの費用</td><td>支払の都度</td><td>資産を使う部門などのセグメント</td></tr>
-<tr class="r2"><td>解約損益・変更による損益</td><td>解約・範囲を縮める変更の時点</td><td>取引が発生した時点のセグメント</td></tr>
+<section id="match" class="l1">
+<p class="eyebrow">1 リースの仕訳の要件｜③ 他システムの仕訳との同期</p>
+<h2>③ 他システムの仕訳との同期：支払のたびに照合する</h2>
+<p class="lead">リース料の支払が照合の対象になる。第1回の2つの形に、相手のシステムの費用を組み替える形が加わる</p>
+<table class="tbl">
+<tr class="hd"><th style="width:19%">分担の形</th><th style="width:27%">固定資産システムの仕訳</th><th style="width:30%">相手のシステムの仕訳<br><span style="font-weight:400">（例：債権・債務管理システム）</span></th><th style="width:24%">照合の対象</th></tr>
+<tr class="ra"><td>債権・債務まで計上する</td><td>(借) リース負債・支払利息・仮払消費税<br>(貸) <span class='u'>未払金</span></td><td>(借) <span class='u'>未払金</span><br>(貸) 預金</td><td><span class='u'>未払金</span><br><span style="color:#5B666B;font-size:24px">照合の単位の例：［取引先］</span></td></tr>
+<tr class="ra"><td>仮勘定で相殺する</td><td>(借) リース負債・支払利息<br>(貸) <span class='u'>リース料仮勘定</span></td><td>(借) <span class='u'>リース料仮勘定</span>・仮払消費税<br>(貸) 未払金</td><td><span class='u'>リース料仮勘定</span><br><span style="color:#5B666B;font-size:24px">照合の単位の例：<br>［参照番号］×［税区分］</span></td></tr>
+<tr class="ra"><td>費用を組み替える</td><td>(借) リース負債・支払利息<br>(貸) <span class='u'>支払リース料</span></td><td>(借) <span class='u'>支払リース料</span>・仮払消費税<br>(貸) 未払金</td><td><span class='u'>支払リース料</span><br><span style="color:#5B666B;font-size:24px">照合の単位の例：<br>［取引先］×［参照番号］</span></td></tr>
 </table>
 <p class="foot">リース仕訳セミナー</p>
-<aside>【3分（累計18分）】②の費用・収益の計上。要件は第1回と同じく、リース台帳の契約の情報、つまり資産の種類・用途・セグメント・日付から、費用・収益を正しい勘定科目・セグメント・会計期間に計上すること。使用権資産の減価償却費は、第1回と同じく資産の種類・用途・セグメントで計上する。支払利息は、リース負債にかかる利息で、リース料の支払に合わせて、または月末などの決まった時期に計上する。支払利息は営業外費用なので、減価償却費と同じ部門などのセグメントで計上することも、部門などを持たせず会社全体で計上することもある。短期リース・少額リースの費用は、使用権資産を計上しないリースのリース料で、減価償却費と同じく資産を使う部門などで計上する。解約損益・変更による損益は、解約や、リースの範囲を縮める契約の変更のときに計上する。変更したときの扱いは第1回と同じで、減価償却費は計上する対象期間の台帳のセグメント、それ以外は取引が発生した時点のセグメントで計上する。</aside>
+<aside>【3.5分（累計24.5分）】③の他システムの仕訳との同期。要件は第1回と同じく、1つの取引の仕訳を固定資産システムとほかのシステムが分担して計上する場合に、両方の仕訳を照合できる単位で計上すること。リースでは、毎回のリース料の支払が照合の対象になる。第1回の取得・売却は取引のたびに1回照合すればよかったが、リースでは契約ごとに、毎月などの支払の回だけ照合がくり返される。取引先はリース会社・貸主・委託先、参照番号は契約番号と支払の回にすることが多い。分担の形は、第1回と同じ2つに加えて、3つ目がある。1つ目は、固定資産システムが未払金と消費税の行まで計上し、債権・債務管理システムが支払で未払金を消し込む形。2つ目は、両方のシステムが同じ仮勘定に反対の仕訳を計上して相殺する形。本資料では、この仮勘定を「リース料仮勘定」と呼ぶ。第1回の取得仮勘定と同じ役割。3つ目は、費用を組み替える形。相手のシステム、たとえば債権・債務管理や購買管理のシステムは、請求書に基づいてリース料を支払リース料などの費用として計上し、支払の業務を変えない。固定資産システムが、その費用をリース負債・支払利息に組み替える。組み替えで支払リース料の残高が0になれば、PLには減価償却費と支払利息だけが残る。支払リース料が、仮勘定と同じく2つのシステムの仕訳をつなぐ照合の対象になる。組み替えを、支払の都度作ることも、決算でまとめて作ることもある。支払の仕訳はリース台帳の支払の予定日に作るので、相手のシステムが実際に支払った日・計上した日とはずれることがあり、その間は照合の対象の勘定に残高が残る。</aside>
 </section>
 
 </div>
-<nav class="nav"><a id="prev" href="06_sync-image.html">◀ 前へ</a><span>7 / 20</span><a href="00_目次.html">目次</a><a id="next" href="08_match.html">次へ ▶</a></nav>
+<nav class="nav"><a id="prev" href="08_pl.html">◀ 前へ</a><span>9 / 20</span><a href="00_目次.html">目次</a><a id="next" href="10_tax.html">次へ ▶</a></nav>
 
 <script>
 function fit() {
