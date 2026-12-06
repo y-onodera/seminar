@@ -1,6 +1,6 @@
 <!doctype html>
 <html lang="ja"><head><meta charset="utf-8">
-<title>11 勘定科目の全体像 | リース仕訳セミナー</title>
+<title>13 ① 同期：台帳への入力がなくても作る仕訳も漏れなく作る | リース仕訳セミナー</title>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@400;500;700&amp;display=swap">
 <style>
 * { margin: 0; }
@@ -21,7 +21,7 @@ x-shape[kind="arrow-down"] { clip-path: polygon(30% 0, 70% 0, 70% 60%, 100% 60%,
 .nav a:hover { background: #3C4447; }
 .nav .off { color: #5E6A6F; padding: 6px 16px; border: 1px solid #3C4447; border-radius: 8px; }
 </style>
-<style>body { counter-reset: page 10; }
+<style>body { counter-reset: page 12; }
 body { font-family: 'Noto Sans JP', 'Yu Gothic', Meiryo, Arial, sans-serif; color: #1E292E; }
 
 section { counter-increment: page; background: #F7F8F6; padding: 128px 128px 160px; display: flex; flex-direction: column; gap: 20px; }
@@ -119,27 +119,25 @@ h2 { font-size: 48px; font-weight: 700; color: #16343A; line-height: 1.2; }
 </style>
 </head><body>
 <div class="stage">
-<section id="accounts" class="l3">
-<p class="eyebrow">2 リースに関係する勘定科目</p>
-<h2>勘定科目の全体像</h2>
-<p class="lead">リースで加わるのは、台帳と同期をとる負債（リース負債）と、支払利息・組み替える費用などのPLの勘定</p>
+<section id="sync-image" class="l1">
+<p class="eyebrow">1 リースの仕訳の要件｜① 台帳と元帳の同期</p>
+<h2>① 同期：台帳への入力がなくても作る仕訳も漏れなく作る</h2>
+<p class="lead">支払（時の経過）や決算の流動への振替と振り戻しが1つ漏れても、合計は合ったまま、［勘定科目］ごとに台帳と一致しなくなる</p>
 <table class="tbl">
-<tr class="hd"><th style="width:44%">勘定科目</th><th style="width:10%">BS・PL</th><th style="width:46%">関係する要件（1部）</th></tr>
-<tr class="r1"><td>使用権資産・使用権資産減価償却累計額</td><td>BS</td><td>① 台帳と元帳の同期</td></tr>
-<tr class="r1"><td>リース負債（流動・固定）</td><td>BS</td><td>① 台帳と元帳の同期</td></tr>
-<tr class="r2"><td>減価償却費・支払利息</td><td>PL</td><td>② 費用・収益の計上</td></tr>
-<tr class="r2"><td>短期リース・少額リースの費用（賃借料など）</td><td>PL</td><td>② 費用・収益の計上</td></tr>
-<tr class="r2"><td>解約損益・変更による損益</td><td>PL</td><td>② 費用・収益の計上</td></tr>
-<tr class="r2"><td>共益費・外注費・支払賃料（歩合）など</td><td>PL</td><td>② 費用・収益の計上</td></tr>
-<tr class="r2"><td>支払リース料（組み替える費用）</td><td>PL</td><td>③ 他システムの仕訳との同期（費用を組み替える形）</td></tr>
-<tr class="ra"><td>未払金・リース料仮勘定・仮払消費税</td><td>BS</td><td>③ 他システムの仕訳との同期</td></tr>
+<tr class="hd"><th style="width:24%">仕訳</th><th style="width:38%">あるべき</th><th style="width:38%">翌期首の振り戻しが漏れた場合</th></tr>
+<tr class="ra"><td>開始</td><td>(借) 使用権資産 1,200<br>(貸) リース負債 1,200</td><td>(借) 使用権資産 1,200<br>(貸) リース負債 1,200</td></tr>
+<tr class="ra"><td>決算：流動への振替</td><td>(借) リース負債 400<br>(貸) リース負債（<span class="k">流動</span>）400</td><td>(借) リース負債 400<br>(貸) リース負債（<span class="k">流動</span>）400</td></tr>
+<tr class="ra"><td>翌期首：振り戻し</td><td>(借) リース負債（<span class="k">流動</span>）400<br>(貸) リース負債 400</td><td>仕訳なし</td></tr>
+<tr class="ra"><td>翌期の支払</td><td>(借) リース負債 400<br>(貸) 未払金 400</td><td>(借) リース負債 400<br>(貸) 未払金 400</td></tr>
+<tr class="r1"><td><b>元帳の残高</b></td><td><b>台帳と一致する</b><br>リース負債：800／流動：0</td><td><b>勘定科目ごとに一致しない</b><br>リース負債：400／流動：400</td></tr>
 </table>
+<p class="note">リース料は1年に400、利息は省く</p>
 <p class="foot">リース仕訳セミナー</p>
-<aside>【3分（累計30分）】ここから2部「リースに関係する勘定科目」。使用権資産と使用権資産減価償却累計額は、第1回の固定資産勘定と同じ扱いで、①の同期の対象。リース負債は第1回にない勘定で、台帳と同期をとる負債。減価償却費は第1回と同じ。支払利息、短期リース・少額リースの費用は第1回にない。短期リース・少額リースの費用は、組み替える支払リース料と分けるため、賃借料などの勘定にする例で示している。解約損益・変更による損益は、第1回の売却損益・除却損と同じ扱い。共益費・外注費・支払賃料（歩合）などは、支払に混ざる費用で、減価償却費以外の費用と同じく、取引の時点のセグメントで計上する。支払リース料は、費用を組み替える形で使う勘定で、PLの勘定だが、仮勘定と同じく、組み替えで残高が0になる。未払金・リース料仮勘定は、第1回の取得の相手勘定と同じ扱い。仮払消費税も第1回と同じ。</aside>
+<aside>【1.5分（累計20分）】同期をとる対象は、残高を動かすもの。台帳への入力、つまり開始・変更・終了・振替・訂正・取消は、第1回と同じく漏れなく仕訳にする。リースでは、台帳への入力がなくても作る仕訳が加わる。1つは時の経過で、減価償却に加えて、リース料の支払もリース台帳の支払の予定に沿って決まった時期に作る。対象期間の分を漏れなく一度だけ作れば台帳と元帳がそろう、という第1回の定型仕訳と同じ考え方。もう1つは決算で、その時点のリース負債の残高のうち1年以内に支払う分をリース負債（流動）へ振り替え、翌期首に振り戻す。これらが漏れると何が起きるかを、振り戻しの例で見る。リース料は1年に400で、利息は省いている。開始でリース負債1,200を計上し、決算で1年以内に支払う400を流動へ振り替え、翌期首に振り戻し、翌期の支払でリース負債から400を減らす。左のあるべき形では、リース負債800、流動0で台帳と一致する。右は翌期首の振り戻しが漏れた場合で、リース負債400、流動400になる。合計は800で合っているが、勘定科目ごとには一致しない。第1回の振替の漏れの例と同じく、残高を動かす仕訳が1つ漏れると、合計は合っても［勘定科目］×セグメントの単位で一致しなくなる。振り戻しが漏れたまま次の決算で流動へ振り替えると、流動の残高が二重になる。</aside>
 </section>
 
 </div>
-<nav class="nav"><a id="prev" href="10_tax.html">◀ 前へ</a><span>11 / 20</span><a href="00_目次.html">目次</a><a id="next" href="12_voucher-types.html">次へ ▶</a></nav>
+<nav class="nav"><a id="prev" href="12_setup.html">◀ 前へ</a><span>13 / 28</span><a href="00_目次.html">目次</a><a id="next" href="14_pl.html">次へ ▶</a></nav>
 
 <script>
 function fit() {

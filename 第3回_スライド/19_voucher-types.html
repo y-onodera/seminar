@@ -1,6 +1,6 @@
 <!doctype html>
 <html lang="ja"><head><meta charset="utf-8">
-<title>04 ① リース台帳と総勘定元帳の同期 | リース仕訳セミナー</title>
+<title>19 伝票の種類と仕訳の要件 | リース仕訳セミナー</title>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@400;500;700&amp;display=swap">
 <style>
 * { margin: 0; }
@@ -21,7 +21,7 @@ x-shape[kind="arrow-down"] { clip-path: polygon(30% 0, 70% 0, 70% 60%, 100% 60%,
 .nav a:hover { background: #3C4447; }
 .nav .off { color: #5E6A6F; padding: 6px 16px; border: 1px solid #3C4447; border-radius: 8px; }
 </style>
-<style>body { counter-reset: page 3; }
+<style>body { counter-reset: page 18; }
 body { font-family: 'Noto Sans JP', 'Yu Gothic', Meiryo, Arial, sans-serif; color: #1E292E; }
 
 section { counter-increment: page; background: #F7F8F6; padding: 128px 128px 160px; display: flex; flex-direction: column; gap: 20px; }
@@ -119,41 +119,27 @@ h2 { font-size: 48px; font-weight: 700; color: #16343A; line-height: 1.2; }
 </style>
 </head><body>
 <div class="stage">
-<section id="ledger" class="l1">
-<p class="eyebrow">1 リースの仕訳の要件｜① 台帳と元帳の同期</p>
-<h2>① リース台帳と総勘定元帳の同期</h2>
-<p class="lead">リース台帳を元帳と同じ単位で集計した残高と、元帳の使用権資産・リース負債の残高を一致させる</p>
-<div class="row" style="align-items:flex-start;gap:24px">
-<div class="col" style="gap:12px;flex:1.5">
-<p class="figt">リース台帳（契約ごと）</p>
+<section id="voucher-types" class="l2">
+<p class="eyebrow">3 リースに関係する伝票の種類</p>
+<h2>伝票の種類と仕訳の要件</h2>
+<p class="lead">伝票の種類によって、関連する要件が異なる。支払は時の経過で、流動への振替と振り戻しは決算と翌期首に作る</p>
 <table class="tbl">
-<tr class="hd"><th>契約</th><th>セグメント</th><th>使用権資産</th><th>減価償却累計額</th><th>リース負債</th></tr>
-<tr class="ra"><td>L-001（機械）</td><td>事業X</td><td style="text-align:right">600</td><td style="text-align:right">200</td><td style="text-align:right">410</td></tr>
-<tr class="ra"><td>L-002（機械）</td><td>事業X</td><td style="text-align:right">300</td><td style="text-align:right">100</td><td style="text-align:right">210</td></tr>
-<tr class="ra"><td>L-003（建物）</td><td>事業Y</td><td style="text-align:right">1,200</td><td style="text-align:right">300</td><td style="text-align:right">920</td></tr>
+<tr class="hd"><th style="width:24%">伝票の種類</th><th style="width:26%">① 台帳と元帳の同期</th><th style="width:22%">② 費用・収益の計上</th><th style="width:28%">③ 他システムの仕訳との同期</th></tr>
+<tr class="ra"><td>開始</td><td>増加</td><td>－</td><td>売買に当たる契約の消費税の債権・債務</td></tr>
+<tr class="ra"><td>支払</td><td>減少（リース負債）</td><td>支払利息</td><td>債権・債務・仮勘定・組み替える費用</td></tr>
+<tr class="ra"><td>減価償却</td><td>減少（使用権資産）</td><td>減価償却費</td><td>－</td></tr>
+<tr class="ra"><td>流動への振替・振り戻し（決算）</td><td>振替（リース負債とリース負債（流動））</td><td>－</td><td>－</td></tr>
+<tr class="ra"><td>変更</td><td>増加・減少</td><td>範囲を縮める場合の損益</td><td>－</td></tr>
+<tr class="ra"><td>終了</td><td>減少</td><td>解約損益</td><td>解約金・購入代金の債権・債務</td></tr>
+<tr class="ra"><td>短期リース・少額リース</td><td>－</td><td>短期リース・少額リースの費用</td><td>債権・債務</td></tr>
 </table>
-</div>
-<x-shape kind="arrow-right" class="arr" style="margin-top:110px"></x-shape>
-<div class="col f1" style="gap:12px">
-<p class="figt">総勘定元帳（［勘定科目］× セグメント）</p>
-<table class="tbl">
-<tr class="hd"><th>勘定科目</th><th>セグメント</th><th>残高</th></tr>
-<tr class="r1"><td>使用権資産</td><td>事業X</td><td style="text-align:right">900</td></tr>
-<tr class="r1"><td>使用権資産減価償却累計額</td><td>事業X</td><td style="text-align:right">△300</td></tr>
-<tr class="r1"><td>リース負債</td><td>事業X</td><td style="text-align:right">620</td></tr>
-<tr class="r1"><td>使用権資産</td><td>事業Y</td><td style="text-align:right">1,200</td></tr>
-<tr class="r1"><td>使用権資産減価償却累計額</td><td>事業Y</td><td style="text-align:right">△300</td></tr>
-<tr class="r1"><td>リース負債</td><td>事業Y</td><td style="text-align:right">920</td></tr>
-</table>
-</div>
-</div>
-<p class="note">間接法で表示し、リース負債にもセグメントを持たせる場合の例</p>
+<p class="note">振替・減損・過年度の訂正・取消は、第1回と同じ形で使用権資産（とリース負債）を対象に作る</p>
 <p class="foot">リース仕訳セミナー</p>
-<aside>【3分（累計9分）】①の同期。要件は、リース台帳の契約を、元帳と同じ［勘定科目］×セグメントの単位で集計した残高と、元帳の使用権資産・使用権資産減価償却累計額・リース負債の残高を一致させること。第1回と同じく、元帳の残高がどの契約から成るかを説明する根拠はリース台帳にある。リース負債の残高、つまりまだ支払っていないリース料のうち元本の分も、リース台帳の支払の予定から決まる。使用権資産と累計額は、固定資産勘定と同じ考え方で、間接法で表示する場合に累計額がある。リース負債は、第1回にない、台帳と同期をとる負債の勘定。例では、L-001とL-002はどちらも事業Xなので、使用権資産を足した900、累計額を足した300、リース負債を足した620が、元帳の事業Xの残高と一致する。使用権資産とリース負債の残高は、開始時は同じだが、減価償却と支払で別々に減るので、その後は一致しない。リース負債には、使用権資産と同じセグメントを持たせることも、セグメントを持たせず会社全体で持つこともある。セグメントを持たせる場合は、支払・解約で減らすときも、増やしたときと同じセグメントで減らす。</aside>
+<aside>【1.5分（累計28分）】ここから3部「リースに関係する伝票の種類」。伝票の種類ごとに、1部の①〜③のどれが関わるかをまとめた。開始は第1回の取得に当たり、使用権資産とリース負債を増やす。売買に当たる契約は、消費税の分の未払金が③の照合の対象になる。支払は第1回にない伝票の種類で、リース負債の減少、支払利息、相手のシステムとの照合の3つすべてが関わる。減価償却は第1回と同じ。流動への振替と振り戻しは、決算でリース負債からリース負債（流動）へ振り替え、翌期首に戻す。変更は、契約の変更などで使用権資産とリース負債を増やしたり減らしたりする。終了は第1回の除却・売却に当たる。短期リース・少額リースは、使用権資産とリース負債を計上しないので、①は関わらない。支払は減価償却と同じく時の経過で作る仕訳、流動への振替と振り戻しは決算と翌期首に作る仕訳。台帳の資産の種類・セグメントの変更による振替、減損、過年度の訂正、取消は、第1回と同じ形で使用権資産とリース負債を対象に作るので、今回は扱わない。この後の仕訳例は、間接法で表示し、リース負債にも使用権資産と同じセグメントを持たせる場合の例。リース負債は期中の勘定科目で示し、流動への振替と振り戻しはその伝票のスライドだけで示す。［税区分］を書いていない行は対象外。</aside>
 </section>
 
 </div>
-<nav class="nav"><a id="prev" href="03_overview.html">◀ 前へ</a><span>4 / 20</span><a href="00_目次.html">目次</a><a id="next" href="05_setup.html">次へ ▶</a></nav>
+<nav class="nav"><a id="prev" href="18_accounts.html">◀ 前へ</a><span>19 / 28</span><a href="00_目次.html">目次</a><a id="next" href="20_start.html">次へ ▶</a></nav>
 
 <script>
 function fit() {

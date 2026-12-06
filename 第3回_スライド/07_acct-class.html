@@ -1,6 +1,6 @@
 <!doctype html>
 <html lang="ja"><head><meta charset="utf-8">
-<title>07 ① 同期：時の経過で作る仕訳も漏れなく作る | リース仕訳セミナー</title>
+<title>07 会計上の区分：使用権資産・短期リース・少額リース | リース仕訳セミナー</title>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@400;500;700&amp;display=swap">
 <style>
 * { margin: 0; }
@@ -119,24 +119,21 @@ h2 { font-size: 48px; font-weight: 700; color: #16343A; line-height: 1.2; }
 </style>
 </head><body>
 <div class="stage">
-<section id="sync-image" class="l1">
-<p class="eyebrow">1 リースの仕訳の要件｜① 台帳と元帳の同期</p>
-<h2>① 同期：時の経過で作る仕訳も漏れなく作る</h2>
-<p class="lead">時の経過で作る仕訳が1つ漏れても、合計は合ったまま、［勘定科目］ごとに台帳と一致しなくなる</p>
+<section id="acct-class" class="l1">
+<p class="eyebrow">1 リースの仕訳の要件｜会計上の区分と税務上の区分</p>
+<h2>会計上の区分：使用権資産・短期リース・少額リース</h2>
+<p class="lead">会計上の区分によって、財務諸表に出る勘定と、作る仕訳が変わる</p>
 <table class="tbl lg">
-<tr class="hd"><th style="width:24%">仕訳</th><th style="width:38%">あるべき</th><th style="width:38%">流動への振替が漏れた場合</th></tr>
-<tr class="ra"><td>開始</td><td>(借) 使用権資産 1,200<br>(貸) リース負債（<span class="k">固定</span>）1,200</td><td>(借) 使用権資産 1,200<br>(貸) リース負債（<span class="k">固定</span>）1,200</td></tr>
-<tr class="ra"><td>流動への振替</td><td>(借) リース負債（<span class="k">固定</span>）400<br>(貸) リース負債（<span class="k">流動</span>）400</td><td>仕訳なし</td></tr>
-<tr class="ra"><td>支払</td><td>(借) リース負債（<span class="k">流動</span>）400<br>(貸) 未払金 400</td><td>(借) リース負債（<span class="k">流動</span>）400<br>(貸) 未払金 400</td></tr>
-<tr class="r1"><td><b>元帳のリース負債の残高</b></td><td><b>台帳と一致する</b><br>固定：800／流動：0</td><td><b>勘定科目ごとに一致しない</b><br>固定：1,200／流動：△400</td></tr>
+<tr class="hd"><th style="width:26%">会計上の区分</th><th style="width:28%">財務諸表に出る勘定</th><th style="width:26%">作る仕訳</th><th style="width:20%">仕訳で必要なこと</th></tr>
+<tr class="r1"><td>使用権資産・リース負債を計上する</td><td>BS：使用権資産・リース負債<br>PL：減価償却費・支払利息</td><td>開始・支払・減価償却・流動への振替と振り戻し・変更・終了</td><td>①〜③ のすべて</td></tr>
+<tr class="r2"><td>短期リース・少額リース</td><td>PL：短期リース・少額リースの費用</td><td>支払の都度の費用だけ</td><td>ほかの費用と分けて集計できること</td></tr>
 </table>
-<p class="note">リース負債を流動・固定に分けて持ち、支払は流動から減らす場合。リース料は1年に400、利息は省く</p>
 <p class="foot">リース仕訳セミナー</p>
-<aside>【3分（累計18分）】時の経過で作る仕訳が漏れると何が起きるかを、流動・固定の振替の例で見る。リース負債を流動・固定の勘定科目に分けて持ち、支払は流動から減らす場合。リース料は1年に400で、分かりやすくするため利息は省いている。開始でリース負債（固定）に1,200を計上し、1年以内に支払う400を流動へ振り替え、支払で流動から400を減らす。左のあるべき形では、固定800、流動0で、台帳と一致する。右は、流動への振替が漏れた場合。支払は流動から減らすので、固定に1,200が残り、流動は△400になる。合計は800で合っているが、勘定科目ごとには一致しない。第1回の振替の漏れの例と同じく、残高を動かす仕訳が1つ漏れると、合計は合っても［勘定科目］×セグメントの単位で一致しなくなる。リースでは、台帳への入力がなくても時の経過で作る仕訳があり、その漏れでも同じことが起きる。</aside>
+<aside>【1分（累計12分）】1-1-1、会計上の区分。会計上の区分によって、財務諸表に出る勘定と作る仕訳が変わる。使用権資産・リース負債を計上するリースは、BSに使用権資産・リース負債、PLに減価償却費・支払利息が出て、開始・支払・減価償却・流動への振替と振り戻し・変更・終了の仕訳を作る。①〜③のすべてが関わる。短期リースはリース期間が12か月以内のリース。短期リース・少額リースは、使用権資産とリース負債を計上しない簡便的な取扱いで、支払の都度の費用だけを作る。選ぶことも、選ばずに使用権資産・リース負債を計上することもある。短期リース・少額リースの費用は、ほかの費用と分けて集計できるようにする。注記で示す場合に備えて、勘定科目を分けて持つことも、リース台帳から集計することもある。</aside>
 </section>
 
 </div>
-<nav class="nav"><a id="prev" href="06_targets.html">◀ 前へ</a><span>7 / 20</span><a href="00_目次.html">目次</a><a id="next" href="08_pl.html">次へ ▶</a></nav>
+<nav class="nav"><a id="prev" href="06_roles.html">◀ 前へ</a><span>7 / 28</span><a href="00_目次.html">目次</a><a id="next" href="08_corp-tax.html">次へ ▶</a></nav>
 
 <script>
 function fit() {
