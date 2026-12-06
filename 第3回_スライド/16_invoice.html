@@ -1,6 +1,6 @@
 <!doctype html>
 <html lang="ja"><head><meta charset="utf-8">
-<title>17 ③ グループ会社から借りるリース | リース仕訳セミナー</title>
+<title>16 インボイス：貸主によって仮払消費税の額が変わる | リース仕訳セミナー</title>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@400;500;700&amp;display=swap">
 <style>
 * { margin: 0; }
@@ -21,7 +21,7 @@ x-shape[kind="arrow-down"] { clip-path: polygon(30% 0, 70% 0, 70% 60%, 100% 60%,
 .nav a:hover { background: #3C4447; }
 .nav .off { color: #5E6A6F; padding: 6px 16px; border: 1px solid #3C4447; border-radius: 8px; }
 </style>
-<style>body { counter-reset: page 16; }
+<style>body { counter-reset: page 15; }
 body { font-family: 'Noto Sans JP', 'Yu Gothic', Meiryo, Arial, sans-serif; color: #1E292E; }
 
 section { counter-increment: page; background: #F7F8F6; padding: 128px 128px 160px; display: flex; flex-direction: column; gap: 20px; }
@@ -119,23 +119,22 @@ h2 { font-size: 48px; font-weight: 700; color: #16343A; line-height: 1.2; }
 </style>
 </head><body>
 <div class="stage">
-<section id="group" class="l1">
-<p class="eyebrow">1 リースの仕訳の要件｜③ 他システムの仕訳との同期</p>
-<h2>③ グループ会社から借りるリース</h2>
-<p class="lead">借手と貸手で計上する勘定が違い、残高を突き合わせても消去できない。突き合わせられるのは毎回の支払額になる</p>
-<table class="tbl">
-<tr class="hd"><th style="width:30%">借手の仕訳に必要なこと</th><th style="width:70%">仕訳での持ち方</th></tr>
-<tr class="ra"><td>相手がグループ会社のリースを分けて集計できる</td><td>支払の伝票は、［取引先］から［関係会社］をセットすることも、直接入れることもある。取引先を持たない伝票（開始・減価償却・決算の振替など）は、［関係会社］を入れることも、［参照番号］からリース台帳で引くこともある</td></tr>
-<tr class="ra"><td>貸手の契約とつなげる</td><td>［参照番号］に貸手と共通の契約番号を入れることも、リース台帳に貸手の契約番号を持たせることもある</td></tr>
-<tr class="ra"><td>消去に要る金額を契約ごとに出せる</td><td>使用権資産・リース負債の残高、減価償却費・支払利息、支払ったリース料を、契約ごと・期間ごとに集計できる</td></tr>
-<tr class="ra"><td>毎回の支払を突き合わせる</td><td>［関係会社］×［参照番号］（契約番号・支払の回）で、貸手の受取と突き合わせる</td></tr>
+<section id="invoice" class="l1">
+<p class="eyebrow">1 リースの仕訳の要件｜会計上の区分と税務上の区分</p>
+<h2>インボイス：貸主によって仮払消費税の額が変わる</h2>
+<p class="lead">貸主（リース会社・家主・委託先）が適格請求書発行事業者か、免税事業者などかで、計上できる仮払消費税の額が変わる</p>
+<table class="tbl lg">
+<tr class="hd"><th style="width:40%">貸主</th><th style="width:60%">仮払消費税の額</th></tr>
+<tr class="ra"><td>適格請求書発行事業者</td><td>課税仕入れの対価にかかる消費税の全額</td></tr>
+<tr class="ra"><td>免税事業者など<br><span style="color:#5B666B;font-size:24px">適格請求書発行事業者でない貸主</span></td><td>経過措置で、消費税の一部だけ<br><span style="color:#5B666B;font-size:24px">残りは費用や使用権資産などの額に含める</span></td></tr>
 </table>
+<p class="note">経過措置の割合は、ファイナンス（売買）は引渡し日、オペレーティング（賃貸借）は支払の都度の日で決まる</p>
 <p class="foot">リース仕訳セミナー</p>
-<aside>【1分（累計24.5分）】1-4-3、グループ会社から借りるリース。借手と貸手がどちらもグループ会社の場合、連結でグループ内のリースを消去する。親会社が外部の貸主から借りた建物、つまりヘッドリースの一部を子会社に転貸する、サブリースの場合は、子会社が親会社を貸主とする借手になる。第1回では、関係会社に対する債権・債務を［関係会社］×［参照番号］で突き合わせた。リースでは、借手は使用権資産・リース負債・減価償却費・支払利息を計上し、貸手は受取リース料や、リース投資資産・受取利息を計上するので、残高が一致せず、突き合わせだけでは消去できない。突き合わせられるのは毎回の支払額、つまり貸手の受取額になる。借手の仕訳に必要なことは4つ。相手がグループ会社のリースを分けて集計できること。支払の伝票は、貸主のグループ会社である［取引先］から関係会社を判断して［関係会社］にセットすることも、直接入れることもある。取引先を持たない伝票、つまり開始、減価償却、決算の流動への振替と振り戻し、月末の支払利息は、［関係会社］を入れることも、［参照番号］の契約番号からリース台帳でグループ内のリースかを引くこともある。貸手の契約とつなげること。消去に要る金額を契約ごとに出せること。毎回の支払を、［関係会社］×［参照番号］で貸手の受取と突き合わせること。連結では、借手の使用権資産などを取り消して支払リース料に戻し、貸手の受取リース料と相殺することもあるが、消去の仕訳は連結の手続で作り、本資料では扱わない。法人税・消費税の扱いは、相手がグループ会社でも変わらない。</aside>
+<aside>【1分（累計23分）】1-1-3、インボイス。貸主、つまりリース会社・家主・委託先が適格請求書発行事業者か、免税事業者などかで、計上できる仮払消費税の額が変わる。適格請求書発行事業者からの課税仕入れは、消費税の全額を仮払消費税にできる。免税事業者など、適格請求書発行事業者でない貸主からの課税仕入れは、経過措置で消費税の一部だけが仮払消費税になり、残りは費用や使用権資産などの額に含める。経過措置の割合は時期によって段階的に下がり、令和8年9月までは8割、令和8年10月から7割。ファイナンス（売買）は引渡し日の割合で決まり、オペレーティング（賃貸借）は支払の都度の日の割合で決まるので、長い契約では途中で割合が変わる。個人の家主から借りる不動産リースなどで、免税事業者などからの課税仕入れになることがある。</aside>
 </section>
 
 </div>
-<nav class="nav"><a id="prev" href="16_tax-lines.html">◀ 前へ</a><span>17 / 28</span><a href="00_目次.html">目次</a><a id="next" href="18_accounts.html">次へ ▶</a></nav>
+<nav class="nav"><a id="prev" href="15_roles.html">◀ 前へ</a><span>16 / 28</span><a href="00_目次.html">目次</a><a id="next" href="17_mgmt-control.html">次へ ▶</a></nav>
 
 <script>
 function fit() {

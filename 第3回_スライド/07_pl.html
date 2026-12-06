@@ -1,6 +1,6 @@
 <!doctype html>
 <html lang="ja"><head><meta charset="utf-8">
-<title>09 インボイス：貸主によって仮払消費税の額が変わる | リース仕訳セミナー</title>
+<title>07 ② 費用・収益の計上 | リース仕訳セミナー</title>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@400;500;700&amp;display=swap">
 <style>
 * { margin: 0; }
@@ -21,7 +21,7 @@ x-shape[kind="arrow-down"] { clip-path: polygon(30% 0, 70% 0, 70% 60%, 100% 60%,
 .nav a:hover { background: #3C4447; }
 .nav .off { color: #5E6A6F; padding: 6px 16px; border: 1px solid #3C4447; border-radius: 8px; }
 </style>
-<style>body { counter-reset: page 8; }
+<style>body { counter-reset: page 6; }
 body { font-family: 'Noto Sans JP', 'Yu Gothic', Meiryo, Arial, sans-serif; color: #1E292E; }
 
 section { counter-increment: page; background: #F7F8F6; padding: 128px 128px 160px; display: flex; flex-direction: column; gap: 20px; }
@@ -119,22 +119,23 @@ h2 { font-size: 48px; font-weight: 700; color: #16343A; line-height: 1.2; }
 </style>
 </head><body>
 <div class="stage">
-<section id="invoice" class="l1">
-<p class="eyebrow">1 リースの仕訳の要件｜会計上の区分と税務上の区分</p>
-<h2>インボイス：貸主によって仮払消費税の額が変わる</h2>
-<p class="lead">貸主（リース会社・家主・委託先）が適格請求書発行事業者か、免税事業者などかで、計上できる仮払消費税の額が変わる</p>
+<section id="pl" class="l1">
+<p class="eyebrow">1 リースの仕訳の要件｜② 費用・収益の計上</p>
+<h2>② 費用・収益の計上</h2>
+<p class="lead">減価償却費は第1回と同じく計上する。リースでは、支払利息と、使用権資産を計上しないリースの費用が加わる</p>
 <table class="tbl lg">
-<tr class="hd"><th style="width:40%">貸主</th><th style="width:60%">仮払消費税の額</th></tr>
-<tr class="ra"><td>適格請求書発行事業者</td><td>課税仕入れの対価にかかる消費税の全額</td></tr>
-<tr class="ra"><td>免税事業者など<br><span style="color:#5B666B;font-size:24px">適格請求書発行事業者でない貸主</span></td><td>経過措置で、消費税の一部だけ<br><span style="color:#5B666B;font-size:24px">残りは費用や使用権資産などの額に含める</span></td></tr>
+<tr class="hd"><th style="width:30%">勘定</th><th style="width:34%">計上の時期</th><th style="width:36%">計上の単位</th></tr>
+<tr class="r2"><td>減価償却費</td><td>毎期くり返し</td><td>第1回と同じ（資産の種類・用途・セグメント）</td></tr>
+<tr class="r2"><td>支払利息</td><td>支払に合わせて、または月末などの決まった時期</td><td>減価償却費と同じセグメント、または会社全体</td></tr>
+<tr class="r2"><td>短期リース・少額リースの費用</td><td>支払の都度</td><td>資産を使う部門などのセグメント</td></tr>
+<tr class="r2"><td>解約損益・変更による損益</td><td>解約・範囲を縮める変更の時点</td><td>取引が発生した時点のセグメント</td></tr>
 </table>
-<p class="note">経過措置の割合は、ファイナンス（売買）は引渡し日、オペレーティング（賃貸借）は支払の都度の日で決まる</p>
 <p class="foot">リース仕訳セミナー</p>
-<aside>【1分（累計14.5分）】1-1-3、インボイス。貸主、つまりリース会社・家主・委託先が適格請求書発行事業者か、免税事業者などかで、計上できる仮払消費税の額が変わる。適格請求書発行事業者からの課税仕入れは、消費税の全額を仮払消費税にできる。免税事業者など、適格請求書発行事業者でない貸主からの課税仕入れは、経過措置で消費税の一部だけが仮払消費税になり、残りは費用や使用権資産などの額に含める。経過措置の割合は時期によって段階的に下がり、令和8年9月までは8割、令和8年10月から7割。ファイナンス（売買）は引渡し日の割合で決まり、オペレーティング（賃貸借）は支払の都度の日の割合で決まるので、長い契約では途中で割合が変わる。個人の家主から借りる不動産リースなどで、免税事業者などからの課税仕入れになることがある。</aside>
+<aside>【1分（累計10.5分）】②の費用・収益の計上。要件は第1回と同じく、リース台帳の契約の情報、つまり資産の種類・用途・セグメント・日付から、費用・収益を正しい勘定科目・セグメント・会計期間に計上すること。使用権資産の減価償却費は、第1回と同じく資産の種類・用途・セグメントで計上する。支払利息は、リース負債にかかる利息で、リース料の支払に合わせて、または月末などの決まった時期に計上する。支払利息は営業外費用なので、減価償却費と同じ部門などのセグメントで計上することも、部門などを持たせず会社全体で計上することもある。短期リース・少額リースの費用は、使用権資産を計上しないリースのリース料で、減価償却費と同じく資産を使う部門などで計上する。解約損益・変更による損益は、解約や、リースの範囲を縮める契約の変更のときに計上する。変更したときの扱いは第1回と同じで、減価償却費は計上する対象期間の台帳のセグメント、それ以外は取引が発生した時点のセグメントで計上する。</aside>
 </section>
 
 </div>
-<nav class="nav"><a id="prev" href="08_roles.html">◀ 前へ</a><span>9 / 28</span><a href="00_目次.html">目次</a><a id="next" href="10_mgmt-control.html">次へ ▶</a></nav>
+<nav class="nav"><a id="prev" href="06_sync-image.html">◀ 前へ</a><span>7 / 28</span><a href="00_目次.html">目次</a><a id="next" href="08_match.html">次へ ▶</a></nav>
 
 <script>
 function fit() {
