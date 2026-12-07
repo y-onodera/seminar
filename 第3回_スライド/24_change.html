@@ -1,6 +1,6 @@
 <!doctype html>
 <html lang="ja"><head><meta charset="utf-8">
-<title>23 減価償却 | リース仕訳セミナー</title>
+<title>24 変更 | リース仕訳セミナー</title>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@400;500;700&amp;display=swap">
 <style>
 * { margin: 0; }
@@ -21,7 +21,7 @@ x-shape[kind="arrow-down"] { clip-path: polygon(30% 0, 70% 0, 70% 60%, 100% 60%,
 .nav a:hover { background: #3C4447; }
 .nav .off { color: #5E6A6F; padding: 6px 16px; border: 1px solid #3C4447; border-radius: 8px; }
 </style>
-<style>body { counter-reset: page 22; }
+<style>body { counter-reset: page 23; }
 body { font-family: 'Noto Sans JP', 'Yu Gothic', Meiryo, Arial, sans-serif; color: #1E292E; }
 
 section { counter-increment: page; background: #F7F8F6; padding: 128px 128px 160px; display: flex; flex-direction: column; gap: 20px; }
@@ -119,21 +119,21 @@ h2 { font-size: 48px; font-weight: 700; color: #16343A; line-height: 1.2; }
 </style>
 </head><body>
 <div class="stage">
-<section id="dep" class="l2">
+<section id="change" class="l2">
 <p class="eyebrow">3 リースに関係する伝票の種類</p>
-<h2>減価償却</h2>
-<p class="lead">使用権資産の減価償却は、第1回の減価償却と同じく、集約と配賦の考え方がそのまま当てはまる</p>
+<h2>変更</h2>
+<p class="lead">契約の変更やリース期間の見直しで、誤りではなくても、使用権資産とリース負債の金額が変わる</p>
 <table class="tbl lg">
 <tr class="hd"><th style="width:30%">場合</th><th style="width:70%">仕訳例</th></tr>
-<tr class="ra"><td>減価償却（間接法）</td><td>(借) <span class="o">減価償却費［事業X・製造1課］</span><br>(貸) <span class="k">使用権資産減価償却累計額［事業X］</span></td></tr>
-<tr class="ra"><td>減価償却（直接法）</td><td>(借) <span class="o">減価償却費［事業X・製造1課］</span><br>(貸) <span class="k">使用権資産［事業X］</span></td></tr>
+<tr class="ra"><td>リース負債が増える<br><span style="color:#5B666B;font-size:24px">期間の延長など</span></td><td>(借) <span class="k">使用権資産［事業X］</span><br>(貸) <span class="k">リース負債［事業X］</span></td></tr>
+<tr class="ra"><td>リースの範囲を縮める<br><span style="color:#5B666B;font-size:24px">物件の一部を返すなど</span></td><td>(借) <span class="k">リース負債［事業X］</span>・<span class="k">使用権資産減価償却累計額［事業X］</span><br>(貸) <span class="k">使用権資産［事業X］</span>・<span class="o">変更による損益［事業X・製造1課］</span></td></tr>
 </table>
 <p class="foot">リース仕訳セミナー</p>
-<aside>【1分（累計33.5分）】減価償却の伝票。使用権資産の減価償却は、第1回の減価償却と同じ形。資産ごとの減価償却費を［勘定科目］×セグメントの単位にまとめる集約や、複数の部門で負担する場合の配賦の考え方が、そのまま当てはまる。費用・収益の行には、資産を使う部門などのセグメントを持たせ、使用権資産減価償却累計額の行は、台帳の契約のセグメントで作る。直接法の場合は、貸方が使用権資産になる。</aside>
+<aside>【1.5分（累計36.5分）】変更の伝票。契約の変更やリース期間の見直しで、リース台帳のリース負債を計算し直したときに、元帳のリース負債と使用権資産を修正する。期間の延長などでリース負債が増える場合は、使用権資産とリース負債を同じ額だけ増やす。対象の物件の一部を返すなど、リースの範囲を縮める場合は、リース負債と使用権資産を減らし、減らした使用権資産の帳簿価額と、減らしたリース負債の差を損益にする。損益が借方になることもある。第1回では、台帳の金額を直すのは訂正だけだった。リースでは、誤りではなく契約の変更でも、使用権資産とリース負債の金額が変わる。</aside>
 </section>
 
 </div>
-<nav class="nav"><a id="prev" href="22_payment-case.html">◀ 前へ</a><span>23 / 28</span><a href="00_目次.html">目次</a><a id="next" href="24_current.html">次へ ▶</a></nav>
+<nav class="nav"><a id="prev" href="23_current.html">◀ 前へ</a><span>24 / 27</span><a href="00_目次.html">目次</a><a id="next" href="25_end.html">次へ ▶</a></nav>
 
 <script>
 function fit() {

@@ -1,6 +1,6 @@
 <!doctype html>
 <html lang="ja"><head><meta charset="utf-8">
-<title>28 質疑応答 | リース仕訳セミナー</title>
+<title>23 流動への振替と振り戻し（決算） | リース仕訳セミナー</title>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@400;500;700&amp;display=swap">
 <style>
 * { margin: 0; }
@@ -21,7 +21,7 @@ x-shape[kind="arrow-down"] { clip-path: polygon(30% 0, 70% 0, 70% 60%, 100% 60%,
 .nav a:hover { background: #3C4447; }
 .nav .off { color: #5E6A6F; padding: 6px 16px; border: 1px solid #3C4447; border-radius: 8px; }
 </style>
-<style>body { counter-reset: page 27; }
+<style>body { counter-reset: page 22; }
 body { font-family: 'Noto Sans JP', 'Yu Gothic', Meiryo, Arial, sans-serif; color: #1E292E; }
 
 section { counter-increment: page; background: #F7F8F6; padding: 128px 128px 160px; display: flex; flex-direction: column; gap: 20px; }
@@ -119,19 +119,22 @@ h2 { font-size: 48px; font-weight: 700; color: #16343A; line-height: 1.2; }
 </style>
 </head><body>
 <div class="stage">
-<section id="closing" class="closing">
-<h2>質疑応答</h2>
-<div class="badges">
-<p class="badge b1">1 リースの仕訳の要件</p>
-<p class="badge b3">2 勘定科目</p>
-<p class="badge b2">3 伝票の種類</p>
-</div>
-<p class="txt">ご質問をお受けします</p>
-<aside>【6分（累計45分）】残りの時間で質疑応答。要件・勘定科目・伝票の種類のどこからでも質問を受ける。</aside>
+<section id="current" class="l2">
+<p class="eyebrow">3 リースに関係する伝票の種類</p>
+<h2>流動への振替と振り戻し（決算）</h2>
+<p class="lead">決算時に、リース負債の残高のうち1年以内に支払う分を流動へ振り替え、翌期首に振り戻す。台帳の変更ではなく、決算の処理として作る</p>
+<table class="tbl lg">
+<tr class="hd"><th style="width:30%">時点</th><th style="width:70%">仕訳例</th></tr>
+<tr class="ra"><td>決算</td><td>(借) <span class="k">リース負債［事業X］</span><br>(貸) <span class="k">リース負債（流動）［事業X］</span></td></tr>
+<tr class="ra"><td>翌期首</td><td>(借) <span class="k">リース負債（流動）［事業X］</span><br>(貸) <span class="k">リース負債［事業X］</span></td></tr>
+</table>
+<p class="note">1年以内に支払う分は、リース台帳の支払の予定から出す。期中の支払は、引き続きリース負債から減らす</p>
+<p class="foot">リース仕訳セミナー</p>
+<aside>【1.5分（累計35分）】流動への振替と振り戻しの伝票。期中はリース負債を1つの勘定科目で持ち、決算時に、その時点のリース負債の残高のうち1年以内に支払う分を、リース台帳の支払の予定から出してリース負債（流動）へ振り替える。翌期が始まったら振り戻し、期中の支払は引き続きリース負債から減らす。第1回の振替は、台帳で資産の種類・セグメントを変更したときの付け替えだったが、流動への振替は、台帳の変更ではなく決算の処理として作られる。振り戻しが漏れると、1部の例のとおり、勘定科目ごとに台帳と一致しなくなり、次の決算で流動の残高が二重になる。四半期など、決算のたびに同じ振替と振り戻しを作る。</aside>
 </section>
 
 </div>
-<nav class="nav"><a id="prev" href="27_short.html">◀ 前へ</a><span>28 / 28</span><a href="00_目次.html">目次</a><span class="off">次へ ▶</span></nav>
+<nav class="nav"><a id="prev" href="22_dep.html">◀ 前へ</a><span>23 / 27</span><a href="00_目次.html">目次</a><a id="next" href="24_change.html">次へ ▶</a></nav>
 
 <script>
 function fit() {

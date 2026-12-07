@@ -1,6 +1,6 @@
 <!doctype html>
 <html lang="ja"><head><meta charset="utf-8">
-<title>17 管理会計・内部統制：区分のずれで変わること | リース仕訳セミナー</title>
+<title>25 終了 | リース仕訳セミナー</title>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@400;500;700&amp;display=swap">
 <style>
 * { margin: 0; }
@@ -21,7 +21,7 @@ x-shape[kind="arrow-down"] { clip-path: polygon(30% 0, 70% 0, 70% 60%, 100% 60%,
 .nav a:hover { background: #3C4447; }
 .nav .off { color: #5E6A6F; padding: 6px 16px; border: 1px solid #3C4447; border-radius: 8px; }
 </style>
-<style>body { counter-reset: page 16; }
+<style>body { counter-reset: page 24; }
 body { font-family: 'Noto Sans JP', 'Yu Gothic', Meiryo, Arial, sans-serif; color: #1E292E; }
 
 section { counter-increment: page; background: #F7F8F6; padding: 128px 128px 160px; display: flex; flex-direction: column; gap: 20px; }
@@ -119,30 +119,22 @@ h2 { font-size: 48px; font-weight: 700; color: #16343A; line-height: 1.2; }
 </style>
 </head><body>
 <div class="stage">
-<section id="mgmt-control" class="l1">
-<p class="eyebrow">1 リースの仕訳の要件｜会計上の区分と税務上の区分</p>
-<h2>管理会計・内部統制：区分のずれで変わること</h2>
-<p class="lead">管理会計は、会計上の区分の金額で見るか、支払うリース料で見るかが分かれる。内部統制は、正しい区分で仕訳を作ったことを後から確かめられるようにする</p>
-<div class="row" style="align-items:stretch">
-<div class="card t0 f1"><h3>管理会計</h3>
-<ul class="pts">
-<li>業績評価：家賃・リース料が減価償却費（営業費用）と支払利息（営業外費用）に分かれる。減価償却費は資産を使う部門などのセグメントで計上する</li>
-<li>原価管理：工場・倉庫などの賃借料が、減価償却費として原価に入る</li>
-<li>投資効率の評価：使用権資産が投下資本に、リース負債が有利子負債に加わる</li>
-</ul></div>
-<div class="card t0 f1"><h3>内部統制</h3>
-<ul class="pts">
-<li>監査証跡：支払・決算の振替の伝票も、［参照番号］から契約と支払の回（決算日）をたどれる</li>
-<li>区分の根拠：伝票から、契約の会計上・税務上の区分と、その判定の根拠をたどれる</li>
-<li>契約の網羅性：外注費・賃借料などに含まれるリースの分を、契約番号でリース台帳の契約と突き合わせられる</li>
-</ul></div>
-</div>
+<section id="end" class="l2">
+<p class="eyebrow">3 リースに関係する伝票の種類</p>
+<h2>終了</h2>
+<p class="lead">終了は使用権資産とリース負債を消す。終わり方によって、仕訳の形が変わる</p>
+<table class="tbl lg">
+<tr class="hd"><th style="width:26%">終わり方</th><th style="width:74%">仕訳例</th></tr>
+<tr class="ra"><td>満了（物件を返す）</td><td>(借) <span class="k">使用権資産減価償却累計額［事業X］</span><br>(貸) <span class="k">使用権資産［事業X］</span></td></tr>
+<tr class="ra"><td>解約</td><td>(借) <span class="k">リース負債［事業X］</span>・<span class="k">使用権資産減価償却累計額［事業X］</span>・<span class="o">解約損益［事業X・製造1課］</span><br>(貸) <span class="k">使用権資産［事業X］</span>・<span class='u'>未払金［取引先：リース会社］</span></td></tr>
+<tr class="ra"><td>買取（物件を買い取る）</td><td>(借) <span class="k">機械装置［事業X］</span>・<span class="k">使用権資産減価償却累計額［事業X］</span><br>(貸) <span class="k">使用権資産［事業X］</span>・<span class="k">減価償却累計額［事業X］</span></td></tr>
+</table>
 <p class="foot">リース仕訳セミナー</p>
-<aside>【1.5分（累計24.5分）】1-1-4の管理会計と、1-1-5の内部統制。管理会計では、会計上の区分で、これまで賃借料、つまり家賃・リース料として1つの費用で見ていたものが、減価償却費と支払利息に分かれ、使用権資産・リース負債が投下資本・負債に入る。税務上のオペレーティングや予算は支払うリース料で見るので、管理会計の数値を、会計上の区分の金額で見るか、支払うリース料で見るかが分かれる。業績評価では、家賃・リース料が営業費用の減価償却費と営業外費用の支払利息に分かれ、店舗・部門などの損益の見え方が変わる。減価償却費は資産を使う部門などのセグメントで計上し、支払利息は同じセグメントで計上することも、会社全体で計上することもある。原価管理では、工場・倉庫などの賃借料が減価償却費として原価に入るので、第1回の固定資産と同じく、資産を使う部門の行に計上する。投資効率の評価では、使用権資産の行に事業・報告セグメントを持たせ、リース負債を有利子負債として事業ごとに見る場合は、リース負債にもセグメントを持たせる。新リース会計基準の前後で業績を比べる場合や、予算を賃借料で立てている場合に備えて、支払ったリース料の額を契約・セグメントごとに集計することもある。内部統制では、会計上の区分と税務上の区分を契約ごとに正しく持ち、仕訳が正しい区分で作られたことを後から確かめられるようにする。監査証跡は、元帳の使用権資産・リース負債の残高をリース台帳の契約で説明すること。支払や決算の流動への振替のように台帳への入力なしに作る伝票も、［参照番号］から契約と支払の回、決算の振替は契約と決算日をたどれるようにする。区分の根拠は、伝票から、契約の会計上の区分・税務上の区分と、その判定の根拠、つまりリース台帳の契約の情報をたどれること。契約の網羅性は、業務委託などに含まれる実質リースや不動産の賃貸借も、リース台帳に登録されていなければ仕訳が作られないので、外注費・賃借料などとして計上されたリースの分を、相手のシステムの仕訳と契約番号でつなげ、リース台帳の契約と突き合わせられるようにすること。</aside>
+<aside>【1.5分（累計38分）】終了の伝票。使用権資産とリース負債を消す伝票で、終わり方によって形が変わる。満了で物件を返す場合は、リース負債は最後の支払で0になっており、使用権資産も減価償却を終えているので、使用権資産と累計額を消すだけになる。第1回の除却に近い。解約では、リース負債の残りと、解約金の未払金、使用権資産の帳簿価額の差が解約損益になる。解約損益が貸方になることもある。解約金の未払金は、支払と同じく相手のシステムとの照合の対象になる。買取では、使用権資産を所有する資産、たとえば機械装置へ振り替え、その後は固定資産台帳で第1回の固定資産として扱う。リース台帳から消した残高と、固定資産台帳に加えた残高が一致していないと、どちらかの台帳と元帳が一致しなくなる。購入代金の支払は、支払の伝票と同じ形。</aside>
 </section>
 
 </div>
-<nav class="nav"><a id="prev" href="16_invoice.html">◀ 前へ</a><span>17 / 28</span><a href="00_目次.html">目次</a><a id="next" href="18_accounts.html">次へ ▶</a></nav>
+<nav class="nav"><a id="prev" href="24_change.html">◀ 前へ</a><span>25 / 27</span><a href="00_目次.html">目次</a><a id="next" href="26_short.html">次へ ▶</a></nav>
 
 <script>
 function fit() {
