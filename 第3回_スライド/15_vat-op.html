@@ -1,6 +1,6 @@
 <!doctype html>
 <html lang="ja"><head><meta charset="utf-8">
-<title>19 開始 | リース仕訳セミナー</title>
+<title>15 消費税の行の分担例：オペレーティング（賃貸借） | リース仕訳セミナー</title>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@400;500;700&amp;display=swap">
 <style>
 * { margin: 0; }
@@ -21,7 +21,7 @@ x-shape[kind="arrow-down"] { clip-path: polygon(30% 0, 70% 0, 70% 60%, 100% 60%,
 .nav a:hover { background: #3C4447; }
 .nav .off { color: #5E6A6F; padding: 6px 16px; border: 1px solid #3C4447; border-radius: 8px; }
 </style>
-<style>body { counter-reset: page 18; }
+<style>body { counter-reset: page 14; }
 body { font-family: 'Noto Sans JP', 'Yu Gothic', Meiryo, Arial, sans-serif; color: #1E292E; }
 
 section { counter-increment: page; background: #F7F8F6; padding: 128px 128px 160px; display: flex; flex-direction: column; gap: 20px; }
@@ -119,22 +119,23 @@ h2 { font-size: 48px; font-weight: 700; color: #16343A; line-height: 1.2; }
 </style>
 </head><body>
 <div class="stage">
-<section id="start" class="l2">
-<p class="eyebrow">3 リースに関係する伝票の種類</p>
-<h2>開始</h2>
-<p class="lead">開始は第1回の取得に当たる。相手勘定が未払金ではなくリース負債になり、リース負債も台帳と同期をとる</p>
+<section id="vat-op" class="l1">
+<p class="eyebrow">1 リースの仕訳の要件｜会計上の区分と税務上の区分</p>
+<h2>消費税の行の分担例：オペレーティング（賃貸借）</h2>
+<p class="lead">仮払消費税は毎回の支払で計上する。課税仕入の［税区分］は、固定資産システムが未払金まで作るときは固定資産システムの行に、それ以外は相手のシステムの行に付く</p>
 <table class="tbl lg">
-<tr class="hd"><th style="width:34%">場合</th><th style="width:66%">仕訳例</th></tr>
-<tr class="ra"><td>開始</td><td>(借) <span class="k">使用権資産［事業X］</span><br>(貸) <span class="k">リース負債［事業X］</span></td></tr>
-<tr class="ra"><td>加わる行の例</td><td>(借) 使用権資産<br>(貸) リース負債・前払リース料・資産除去債務</td></tr>
-<tr class="ra"><td>売買に当たる契約</td><td>(借) 仮払消費税［課税仕入］<br>(貸) <span class='u'>未払金［取引先：リース会社］</span></td></tr>
+<tr class="hd"><th style="width:22%">分担の形</th><th style="width:40%">固定資産システムの支払の仕訳</th><th style="width:38%">相手のシステムの仕訳</th></tr>
+<tr class="ra"><td>債権・債務まで計上する</td><td>(借) リース負債・支払利息・<b>仮払消費税［課税仕入］</b><br>(貸) <span class="u">未払金</span></td><td>(借) <span class="u">未払金</span><br>(貸) 預金</td></tr>
+<tr class="ra"><td>仮勘定で相殺する</td><td>(借) リース負債・支払利息<br>(貸) <span class="u">リース料仮勘定</span></td><td>(借) <span class="u">リース料仮勘定</span><b>［課税仕入］</b>・仮払消費税<br>(貸) 未払金</td></tr>
+<tr class="ra"><td>費用を組み替える</td><td>(借) リース負債・支払利息<br>(貸) <span class="u">支払リース料</span></td><td>(借) <span class="u">支払リース料</span><b>［課税仕入］</b>・仮払消費税<br>(貸) 未払金</td></tr>
 </table>
+<p class="note">［税区分］を書いていない行は対象外</p>
 <p class="foot">リース仕訳セミナー</p>
-<aside>【1分（累計29分）】開始の伝票。第1回の取得に当たる。違いは、相手勘定が未払金ではなくリース負債になることと、そのリース負債も台帳と同期をとることで、開始の時点では使用権資産とリース負債の両方が①の対象になる。開始より前に支払ったリース料、つまり前払リース料や、原状回復の費用の見積り、つまり資産除去債務を使用権資産に含める場合は、その行が加わる。売買に当たる契約は、1部で見たとおり、仮払消費税［課税仕入］と、消費税の分の未払金の行が加わる。課税仕入れの対価はリース料総額で、使用権資産の額とは一致しない。この未払金は、相手のシステムとの照合の対象になる。</aside>
+<aside>【1.5分（累計21.5分）】オペレーティング、つまり賃貸借の場合の分担例。仮払消費税は毎回の支払で計上する。課税仕入れの対価は、その回の支払の総額で、リース負債の減少と支払利息の合計。債権・債務まで計上する形では、固定資産システムが支払の伝票に仮払消費税の行を作り、その行が課税仕入になる。相手のシステムは未払金を払うだけ。仮勘定で相殺する形では、相手のシステムが請求書に基づいてリース料仮勘定と仮払消費税を計上し、課税仕入の［税区分］はリース料仮勘定の行に付く。固定資産システムのリース料仮勘定の行は対象外。費用を組み替える形も同じで、相手のシステムの支払リース料の行が課税仕入になり、固定資産システムが組み替える支払リース料の行は対象外。どの形でも、固定資産システムのリース負債・支払利息の行は課税仕入の対象外。</aside>
 </section>
 
 </div>
-<nav class="nav"><a id="prev" href="18_voucher-types.html">◀ 前へ</a><span>19 / 27</span><a href="00_目次.html">目次</a><a id="next" href="20_payment.html">次へ ▶</a></nav>
+<nav class="nav"><a id="prev" href="14_tax-lines.html">◀ 前へ</a><span>15 / 30</span><a href="00_目次.html">目次</a><a id="next" href="16_vat-fin.html">次へ ▶</a></nav>
 
 <script>
 function fit() {

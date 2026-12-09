@@ -1,0 +1,154 @@
+<!doctype html>
+<html lang="ja"><head><meta charset="utf-8">
+<title>19 連結での消去 | リース仕訳セミナー</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@400;500;700&amp;display=swap">
+<style>
+* { margin: 0; }
+html, body { height: 100%; }
+body { font: 32px/1.2 sans-serif; background: #2B3033; display: flex; flex-direction: column; align-items: center; justify-content: center; }
+.stage { width: 1920px; height: 1080px; box-shadow: 0 8px 40px rgba(0,0,0,.4); }
+.stage > section { width: 1920px; height: 1080px; overflow: hidden; box-sizing: border-box; position: relative; isolation: isolate; }
+aside { display: none !important; }
+h1 { font-size: 96px; font-weight: 600 } h2 { font-size: 64px; font-weight: 600 } h3 { font-size: 44px; font-weight: 600 }
+p, li, h1, h2, h3, td, th { overflow-wrap: break-word; text-wrap: pretty; }
+table { width: 100%; border-collapse: separate; border-spacing: 0; border: solid #0003; border-width: 2px 0 0 2px; }
+th, td { padding: .35em .6em; text-align: left; border: solid #0003; border-width: 0 2px 2px 0; }
+x-shape, x-icon, x-embed { display: block; }
+x-shape[kind="arrow-right"] { clip-path: polygon(0 30%, 60% 30%, 60% 0, 100% 50%, 60% 100%, 60% 70%, 0 70%); }
+x-shape[kind="arrow-down"] { clip-path: polygon(30% 0, 70% 0, 70% 60%, 100% 60%, 50% 100%, 0 60%, 30% 60%); }
+.nav { display: flex; gap: 28px; align-items: center; margin-top: 18px; font: 20px 'Yu Gothic', Meiryo, sans-serif; color: #C9D3D6; }
+.nav a { color: #E8EEF0; text-decoration: none; padding: 6px 16px; border: 1px solid #5E6A6F; border-radius: 8px; }
+.nav a:hover { background: #3C4447; }
+.nav .off { color: #5E6A6F; padding: 6px 16px; border: 1px solid #3C4447; border-radius: 8px; }
+</style>
+<style>body { counter-reset: page 18; }
+body { font-family: 'Noto Sans JP', 'Yu Gothic', Meiryo, Arial, sans-serif; color: #1E292E; }
+
+section { counter-increment: page; background: #F7F8F6; padding: 128px 128px 160px; display: flex; flex-direction: column; gap: 20px; }
+section.cover, section.closing { background: #16343A; color: #EEF3F1; padding: 128px; justify-content: center; gap: 36px; }
+
+/* 見出しまわり */
+.eyebrow { align-self: flex-start; font-size: 24px; font-weight: 700; color: #FBFBF8; background: #4A5A61; padding: 6px 22px; border-radius: 40px; }
+.l1 .eyebrow { background: #0F6E64; }
+.l2 .eyebrow { background: #A8530F; }
+.l3 .eyebrow { background: #2F5D8A; }
+h2 { font-size: 48px; font-weight: 700; color: #16343A; line-height: 1.2; }
+.lead { font-size: 28px; font-weight: 700; color: #4A5A61; line-height: 1.45; }
+
+/* レイアウト */
+.row { display: flex; flex-direction: row; gap: 32px; align-items: stretch; }
+.col { display: flex; flex-direction: column; gap: 20px; min-width: 0; }
+.f1 { flex: 1; }
+.f2 { flex: 2; }
+.f3 { flex: 3; }
+.f4 { flex: 4; }
+.f5 { flex: 5; }
+.f6 { flex: 6; }
+
+/* カード */
+.card { background: #FDFDFB; border-radius: 20px; padding: 24px 30px; display: flex; flex-direction: column; gap: 10px; box-shadow: 0px 2px 10px rgba(22, 52, 58, 0.08); }
+.card.t0 { background: #ECEFEF; box-shadow: none; }
+.card.t1 { background: #E1F0ED; box-shadow: none; }
+.card.t2 { background: #FBEADB; box-shadow: none; }
+.card h3 { font-size: 28px; font-weight: 700; color: #16343A; line-height: 1.3; }
+.card .c1 { color: #0F6E64; }
+.card .c2 { color: #A04E0E; }
+
+/* 本文 */
+.pts { font-size: 24px; line-height: 1.5; color: #1E292E; padding-left: 1.1em; }
+.txt { font-size: 24px; line-height: 1.5; color: #1E292E; }
+.note { font-size: 24px; line-height: 1.45; color: #5B666B; }
+.k { color: #0F6E64; font-weight: 700; }
+.o { color: #A04E0E; font-weight: 700; }
+.u { font-weight: 700; text-decoration: underline; text-underline-offset: 4px; }
+
+/* 本資料の呼び方（定義の枠） */
+.defs { background: #FDFDFB; border-radius: 20px; padding: 12px 30px; display: flex; flex-direction: column; gap: 2px; box-shadow: 0px 2px 10px rgba(22, 52, 58, 0.08); }
+.defs h3 { font-size: 26px; font-weight: 700; color: #16343A; }
+.defs .pts { font-size: 26px; }
+.defs b { color: #16343A; }
+
+/* 表 */
+.tbl { font-size: 24px; color: #1E292E; width: 100%; }
+.tbl.lg { font-size: 28px; }
+.tbl.lg td, .tbl.lg th { padding-top: .5em; padding-bottom: .5em; }
+.tbl th { color: #FBFBF8; }
+.hd { background: #4A5A61; }
+.hd1 { background: #0F6E64; }
+.hd2 { background: #A8530F; }
+.ra { background: #FDFDFB; }
+.r1 { background: #E1F0ED; }
+.r2 { background: #FBEADB; }
+.r0 { background: #ECEFEF; }
+.tbl .c { text-align: center; }
+
+/* 図 */
+.arr { width: 64px; height: 34px; background: #8A979C; align-self: center; flex: none; }
+.arrd { width: 40px; height: 48px; background: #8A979C; align-self: center; flex: none; }
+.flowbox { flex: 1; background: #ECEFEF; border-radius: 20px; padding: 28px 24px; display: flex; flex-direction: column; gap: 10px; align-items: center; }
+.flowbox h3 { font-size: 30px; font-weight: 700; color: #16343A; text-align: center; }
+.flowbox .txt { text-align: center; }
+
+/* 2×2 */
+.grid2 { display: grid; grid-template-columns: 220px 1fr 1fr; grid-template-rows: 64px 1fr 1fr; gap: 16px; flex: 1; }
+.gh { background: #4A5A61; border-radius: 14px; display: flex; align-items: center; justify-content: center; }
+.gh p { font-size: 26px; font-weight: 700; color: #FBFBF8; text-align: center; }
+.gc { border-radius: 18px; padding: 22px 28px; display: flex; flex-direction: column; gap: 6px; justify-content: center; }
+.gc .name { font-size: 34px; font-weight: 700; color: #16343A; line-height: 1.3; }
+.gc .txt { color: #3F4A4F; }
+
+/* フッター */
+.foot { position: absolute; left: 128px; bottom: 64px; width: 1664px; font-size: 24px; color: #6B7378; }
+.foot::after { content: "　｜　" counter(page); }
+
+/* 表紙・最終 */
+.kicker { font-size: 30px; font-weight: 700; color: #9CC9C1; }
+.cover h1 { font-size: 80px; font-weight: 700; color: #FBFBF8; line-height: 1.25; }
+.sub { font-size: 36px; color: #D6E6E3; }
+.badges { display: flex; flex-direction: row; gap: 24px; }
+.badge { font-size: 28px; font-weight: 700; color: #FBFBF8; padding: 12px 32px; border-radius: 40px; }
+.b0 { background: #4A5A61; }
+.b1 { background: #0F6E64; }
+.b2 { background: #A8530F; }
+.b3 { background: #2F5D8A; }
+.closing h2 { font-size: 64px; color: #FBFBF8; }
+.closing .txt { font-size: 32px; color: #D6E6E3; }
+.closing .card { background: #21474E; box-shadow: none; }
+.closing .card .txt { font-size: 28px; color: #EEF3F1; }
+.figt { font-size: 26px; font-weight: 700; color: #16343A; }
+</style>
+</head><body>
+<div class="stage">
+<section id="group" class="l1">
+<p class="eyebrow">1 リースの仕訳の要件｜グループ会社から借りるリース</p>
+<h2>連結での消去</h2>
+<p class="lead">連結で消去できるように、開始から終了までのどの伝票でも相手がグループ会社のリースを分けて集計し、消去に要る金額を契約ごとに出せるようにする</p>
+<table class="tbl">
+<tr class="hd"><th style="width:32%">背景</th><th style="width:68%">借手の仕訳に要ること</th></tr>
+<tr class="ra"><td>連結では内部取引を消去する</td><td>開始・支払・減価償却・流動への振替・変更・終了のどの伝票からも、相手がグループ会社のリースを分けて集計できる</td></tr>
+<tr class="ra"><td>新リース会計基準で、グループ内のリースが台帳に載る</td><td>契約ごとに、貸主がグループ会社かをリース台帳に持つ</td></tr>
+<tr class="ra"><td>借手と貸手の計上が一致しない</td><td>使用権資産・リース負債の残高、減価償却費・支払利息、支払ったリース料を、契約ごと・期間ごとに集計できる</td></tr>
+<tr class="ra"><td>貸手の契約と対応づける</td><td>借手の契約を貸手の契約とつなげられる（［参照番号］に共通の契約番号、またはリース台帳に貸手の契約番号）</td></tr>
+<tr class="ra"><td>毎回の支払を突き合わせる</td><td>［関係会社］×［参照番号］（契約番号・支払の回）で、貸手の受取と突き合わせる</td></tr>
+</table>
+<p class="foot">リース仕訳セミナー</p>
+<aside>【1.5分（累計27.5分）】最後に、グループ会社から借りるリース。相手がグループ会社のリースは、連結で内部取引として消去する。新リース会計基準では借手が使用権資産・リース負債を計上するので、支払だけでなく、開始から終了までのどの伝票でもグループ内のリースを分けて集計でき、消去に要る金額を契約ごとに出せるようにする。背景は5つ。1つ目、連結では内部取引を消去する。借手が計上した使用権資産・リース負債・減価償却費・支払利息は、連結ではグループ内の取引として取り消す対象になる。2つ目、新リース会計基準で、グループ内のリースが台帳に載る。旧基準では、親会社やグループの不動産会社から借りる事務所・店舗の多くは賃貸借で、支払リース料を計上するだけだった。不動産リース・実質リースも使用権資産・リース負債を計上するようになり、リース台帳に載るグループ内の契約が増えた。3つ目、借手と貸手の計上が一致しない。旧基準の賃貸借は、借手の支払リース料と貸手の受取リース料を相殺すれば消えた。新リース会計基準では、借手は使用権資産・リース負債・減価償却費・支払利息を、貸手は受取リース料や、リース投資資産・受取利息を計上するので、勘定も金額も一致せず、相殺だけでは消えない。4つ目、貸手の契約と対応づける。親会社が外部の貸主から借りた建物、つまりヘッドリースの一部を子会社に転貸する、サブリースの場合は、子会社が親会社を貸主とする借手になる。連結で消すのはグループ内のサブリースだけで、ヘッドリースは残る。リース期間・支払の予定などの前提が借手と貸手で違うと、消去で差額が出る。5つ目、毎回の支払を突き合わせる。第1回のグループ会社の会計システムとの突き合わせに当たり、借手と貸手で一致するのは毎回の支払額、つまり貸手の受取額。相手がグループ会社かは、支払の伝票なら、貸主のグループ会社である［取引先］から関係会社を判断して［関係会社］にセットすることも、直接入れることもある。取引先を持たない伝票、つまり開始、減価償却、決算の流動への振替と振り戻し、変更、終了は、［関係会社］を入れることも、［参照番号］の契約番号からリース台帳でグループ内のリースかを引くこともある。連結では、借手の使用権資産などを取り消して支払リース料に戻し、貸手の受取リース料と相殺することもあるが、消去の仕訳は連結の手続で作り、本資料では扱わない。法人税・消費税は法人ごとに課税されるので、扱いは相手がグループ会社でも変わらない。</aside>
+</section>
+
+</div>
+<nav class="nav"><a id="prev" href="18_year-end.html">◀ 前へ</a><span>19 / 30</span><a href="00_目次.html">目次</a><a id="next" href="20_accounts.html">次へ ▶</a></nav>
+
+<script>
+function fit() {
+  var s = Math.min(window.innerWidth / 1920, (window.innerHeight - 90) / 1080);
+  document.querySelector('.stage').style.zoom = s;
+}
+window.addEventListener('resize', fit); fit();
+document.addEventListener('keydown', function (e) {
+  var id = { ArrowRight: 'next', PageDown: 'next', ' ': 'next', ArrowLeft: 'prev', PageUp: 'prev' }[e.key];
+  var a = id && document.getElementById(id);
+  if (a && a.href) { location.href = a.href; }
+});
+</script>
+
+</body></html>

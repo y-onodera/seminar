@@ -1,6 +1,6 @@
 <!doctype html>
 <html lang="ja"><head><meta charset="utf-8">
-<title>10 リースでは、会計上と税務上で区分が異なる | リース仕訳セミナー</title>
+<title>13 仮払消費税を計上する時点 | リース仕訳セミナー</title>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@400;500;700&amp;display=swap">
 <style>
 * { margin: 0; }
@@ -21,7 +21,7 @@ x-shape[kind="arrow-down"] { clip-path: polygon(30% 0, 70% 0, 70% 60%, 100% 60%,
 .nav a:hover { background: #3C4447; }
 .nav .off { color: #5E6A6F; padding: 6px 16px; border: 1px solid #3C4447; border-radius: 8px; }
 </style>
-<style>body { counter-reset: page 9; }
+<style>body { counter-reset: page 12; }
 body { font-family: 'Noto Sans JP', 'Yu Gothic', Meiryo, Arial, sans-serif; color: #1E292E; }
 
 section { counter-increment: page; background: #F7F8F6; padding: 128px 128px 160px; display: flex; flex-direction: column; gap: 20px; }
@@ -119,23 +119,23 @@ h2 { font-size: 48px; font-weight: 700; color: #16343A; line-height: 1.2; }
 </style>
 </head><body>
 <div class="stage">
-<section id="classes" class="l1">
+<section id="vat-timing" class="l1">
 <p class="eyebrow">1 リースの仕訳の要件｜会計上の区分と税務上の区分</p>
-<h2>リースでは、会計上と税務上で区分が異なる</h2>
-<p class="lead">新リース会計基準で、会計上はどのリースも使用権資産・リース負債を計上するが、税務上はファイナンス（売買）とオペレーティング（賃貸借）に分かれる</p>
-<table class="tbl lg">
-<tr class="hd"><th style="width:20%">契約の種類</th><th style="width:40%">会計上の区分（新リース会計基準）</th><th style="width:40%">税務上の区分（法人税・消費税）</th></tr>
-<tr class="ra"><td>動産リース</td><td>使用権資産・リース負債を計上する<br><span style="color:#5B666B;font-size:24px">短期リース・少額リースに当たるものは、費用として計上することもできる</span></td><td>ファイナンス（売買）か、オペレーティング（賃貸借）か、契約による</td></tr>
-<tr class="ra"><td>不動産リース</td><td>同上</td><td>原則としてオペレーティング（賃貸借）</td></tr>
-<tr class="ra"><td>実質リース</td><td>同上（リースの分）</td><td>原則としてオペレーティング（賃貸借・役務の提供）</td></tr>
+<h2>仮払消費税を計上する時点</h2>
+<p class="lead">仮払消費税の行は、ファイナンス（売買）は開始の伝票にまとめて作り、オペレーティング（賃貸借）は支払の伝票にその都度作る</p>
+<table class="tbl">
+<tr class="hd"><th style="width:19%">観点</th><th style="width:25%">固定資産（第1回の取得）</th><th style="width:30%">ファイナンス（売買）</th><th style="width:26%">オペレーティング（賃貸借）</th></tr>
+<tr class="ra"><td>計上する時点</td><td>取得時（引渡し時）にまとめて</td><td>引渡し時（リースの開始）にまとめて</td><td>支払の都度</td></tr>
+<tr class="ra"><td>仮払消費税の行を持つ伝票</td><td>取得</td><td>開始</td><td>支払</td></tr>
+<tr class="ra"><td>課税仕入れの対価</td><td>取得価額</td><td>契約上のリース料総額<br><span style="color:#5B666B;font-size:24px">利息相当額を含む</span></td><td>支払の総額<br><span style="color:#5B666B;font-size:24px">リース負債の減少と支払利息の合計</span></td></tr>
+<tr class="ra"><td>仮払消費税の相手勘定</td><td><span class="u">未払金</span><br><span style="color:#5B666B;font-size:24px">取得代金とあわせて支払う</span></td><td><span class="u">未払金</span><br><span style="color:#5B666B;font-size:24px">消費税の分を、毎回の支払で減らす</span></td><td><span class="u">未払金</span><br><span style="color:#5B666B;font-size:24px">その回の支払</span></td></tr>
 </table>
-<p class="note">旧基準では会計上もファイナンス・オペレーティングで分け、税務とおおむねそろっていた</p>
 <p class="foot">リース仕訳セミナー</p>
-<aside>【2.5分（累計15.5分）】ここから、リースに固有の話題を深掘りする。まず、会計上の区分と税務上の区分の違いを見る。新リース会計基準では、同じリースの契約が、会計上は「使用権資産・リース負債を計上する」か「短期リース・少額リースとして費用にする」か、税務上は「ファイナンス（売買）」か「オペレーティング（賃貸借）」か、という異なる区分で扱われる。これが、新リース会計基準のもとで、リースに固有に出てくる点。税務は法人税と消費税で、どちらもファイナンス（売買）かオペレーティング（賃貸借）かで扱いが分かれる。動産リースは旧基準と同じファイナンス・オペレーティングの考え方で分かれ、不動産リース・実質リースは原則としてオペレーティング（賃貸借）になる。会計上の区分は、契約の種類によらず、リース期間と金額で決まる。税務上の区分は、短期リース・少額リースでも契約の要件で決まり、多くはオペレーティングになる。税務のファイナンス（売買）は、解約できないことと、リース料で物件の取得価額のほぼ全部を払うこと、いわゆるフルペイアウトの2つを満たすもの。資産の種類は問わないので、建物でもこの2つを満たせば売買になるが、多くの事務所・店舗の賃貸借や業務委託の契約は中途解約ができ、賃貸借になる。旧基準では、会計上もファイナンス・オペレーティングで分け、税務の売買・賃貸借とおおむねそろっていた。新リース会計基準で、会計上はどれも使用権資産・リース負債を計上するようになり、税務上の区分とずれた。この区分の違いから、次の3つが出てくる。1つ目は、法人税の金額を作るための組み替え。2つ目は、仮払消費税を計上する時点の違い。3つ目として、会計上も、使用権資産・リース負債を計上するか、短期リース・少額リースとして費用にするかで、BS・PLの科目が異なる。</aside>
+<aside>【1.5分（累計18.5分）】次は消費税。まず、仮払消費税を計上する時点。会計の処理ではなく、税務上の区分で決まる。ファイナンス（売買）は、固定資産の取得と同じく、引渡し時、つまりリースの開始時にまとめて計上する。オペレーティング（賃貸借）は、支払の都度計上する。第1回の固定資産の取得と対比すると、ファイナンスは、計上する時点と、仮払消費税の行を持つ伝票（開始）は固定資産と同じ。違うのは、課税仕入れの対価が利息相当額を含む契約上のリース料総額であることと、支払がリース期間にわたるので、開始時の仮払消費税の相手の未払金が、毎回の支払で少しずつ減ること。オペレーティングは、支払の伝票で、リース負債の減少と支払利息の合計を対価として、その都度計上する。課税仕入の［税区分］は、課税仕入れの対価を金額に持つ行に付ける。ファイナンスは開始の伝票のその行で、使用権資産・リース負債の行は対象外。オペレーティングは支払の伝票のその行で、リース負債・支払利息の行は対象外。契約書で利息相当額を明示した場合は、その分が非課税になる。会計の支払利息は消費税の利子ではないので、それだけでは非課税にならない。動産のファイナンスでも、賃借料として経理する場合（少額リースなど）は、支払の都度計上することもできる。使用権資産は、利息相当額を除いたリース負債に前払リース料などを足した額で、リース期間も延長オプションを含むことがあるので、使用権資産の行の金額から税額は出せない。リース料総額を摘要に書くことも、リース台帳から出した資料を残すこともある。不動産リースは、土地・住宅の賃借は非課税、事務所・店舗などは課税で、契約・物件ごとに［税区分］が決まる。</aside>
 </section>
 
 </div>
-<nav class="nav"><a id="prev" href="09_tax-lines.html">◀ 前へ</a><span>10 / 27</span><a href="00_目次.html">目次</a><a id="next" href="11_corp-tax.html">次へ ▶</a></nav>
+<nav class="nav"><a id="prev" href="12_corp-tax.html">◀ 前へ</a><span>13 / 30</span><a href="00_目次.html">目次</a><a id="next" href="14_tax-lines.html">次へ ▶</a></nav>
 
 <script>
 function fit() {

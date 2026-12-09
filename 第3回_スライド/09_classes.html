@@ -1,6 +1,6 @@
 <!doctype html>
 <html lang="ja"><head><meta charset="utf-8">
-<title>06 ① 同期：台帳への入力がなくても作る仕訳も漏れなく作る | リース仕訳セミナー</title>
+<title>09 会計上の区分と税務上の区分 | リース仕訳セミナー</title>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@400;500;700&amp;display=swap">
 <style>
 * { margin: 0; }
@@ -21,7 +21,7 @@ x-shape[kind="arrow-down"] { clip-path: polygon(30% 0, 70% 0, 70% 60%, 100% 60%,
 .nav a:hover { background: #3C4447; }
 .nav .off { color: #5E6A6F; padding: 6px 16px; border: 1px solid #3C4447; border-radius: 8px; }
 </style>
-<style>body { counter-reset: page 5; }
+<style>body { counter-reset: page 8; }
 body { font-family: 'Noto Sans JP', 'Yu Gothic', Meiryo, Arial, sans-serif; color: #1E292E; }
 
 section { counter-increment: page; background: #F7F8F6; padding: 128px 128px 160px; display: flex; flex-direction: column; gap: 20px; }
@@ -119,24 +119,23 @@ h2 { font-size: 48px; font-weight: 700; color: #16343A; line-height: 1.2; }
 </style>
 </head><body>
 <div class="stage">
-<section id="sync-image" class="l1">
-<p class="eyebrow">1 リースの仕訳の要件｜① 台帳と元帳の同期</p>
-<h2>① 同期：台帳への入力がなくても作る仕訳も漏れなく作る</h2>
-<p class="lead">リース台帳の支払の予定に沿って作る支払が1回漏れると、元帳のリース負債が台帳と一致しなくなる</p>
+<section id="classes" class="l1">
+<p class="eyebrow">1 リースの仕訳の要件｜会計上の区分と税務上の区分</p>
+<h2>会計上の区分と税務上の区分</h2>
+<p class="lead">契約ごとに、会計上の区分（使用権資産・リース負債を計上するか、短期リース・少額リースとして費用にするか）と、税務上の区分（ファイナンス（売買）かオペレーティング（賃貸借）か）の両方を持つ</p>
 <table class="tbl lg">
-<tr class="hd"><th style="width:24%">仕訳</th><th style="width:38%">あるべき</th><th style="width:38%">2回目の支払が漏れた場合</th></tr>
-<tr class="ra"><td>開始</td><td>(借) 使用権資産 1,200<br>(貸) <span class="k">リース負債</span> 1,200</td><td>(借) 使用権資産 1,200<br>(貸) <span class="k">リース負債</span> 1,200</td></tr>
-<tr class="ra"><td>1回目の支払</td><td>(借) <span class="k">リース負債</span> 400<br>(貸) 未払金 400</td><td>(借) <span class="k">リース負債</span> 400<br>(貸) 未払金 400</td></tr>
-<tr class="ra"><td>2回目の支払</td><td>(借) <span class="k">リース負債</span> 400<br>(貸) 未払金 400</td><td>仕訳なし</td></tr>
-<tr class="r1"><td><b>元帳のリース負債</b></td><td><b>台帳と一致する</b><br>400</td><td><b>台帳（400）と一致しない</b><br>800。相手のシステムの未払金とも照合できない</td></tr>
+<tr class="hd"><th style="width:20%">契約の種類</th><th style="width:40%">会計上の区分（新リース会計基準）</th><th style="width:40%">税務上の区分（法人税・消費税）</th></tr>
+<tr class="ra"><td>動産リース</td><td>使用権資産・リース負債を計上する<br><span style="color:#5B666B;font-size:24px">短期リース・少額リースに当たるものは、費用として計上することもできる</span></td><td>ファイナンス（売買）か、オペレーティング（賃貸借）か、契約による</td></tr>
+<tr class="ra"><td>不動産リース</td><td>同上</td><td>原則としてオペレーティング（賃貸借）</td></tr>
+<tr class="ra"><td>実質リース</td><td>同上（リースの分）</td><td>原則としてオペレーティング（賃貸借・役務の提供）</td></tr>
 </table>
-<p class="note">リース料は1回400、利息は省く</p>
+<p class="note">旧基準では会計上もファイナンス・オペレーティングで分け、税務とおおむねそろっていた</p>
 <p class="foot">リース仕訳セミナー</p>
-<aside>【1.5分（累計9.5分）】同期をとる対象は、残高を動かすもの。台帳への入力、つまり開始・変更・終了・振替・訂正・取消は、第1回と同じく漏れなく仕訳にする。リースでは、台帳への入力がなくても作る仕訳が加わる。1つは時の経過で作る減価償却。もう1つはリース料の支払で、リース台帳の支払の予定、つまり契約の支払日・支払額に沿って作り、その回の支払額をリース負債の取り崩しと支払利息に分けて計上する。これが漏れると何が起きるかを見る。リース料は1回400で、利息は省いている。開始でリース負債1,200を計上し、支払のたびに400を減らす。左のあるべき形では、2回目の支払の後のリース負債は400で台帳と一致する。右は2回目の支払が漏れた場合で、元帳のリース負債は800のまま残り、台帳の400と一致しない。相手のシステムの未払金とも照合できない。第1回の振替の漏れの例と同じく、残高を動かす仕訳が1つ漏れると、台帳と元帳が一致しなくなる。対象期間の分を漏れなく一度だけ作れば台帳と元帳がそろう、という第1回の定型仕訳と同じ考え方。なお、決算の流動への振替と振り戻しは、決算書の見せ方のための仕訳で、台帳と同期をとる残高は動かさない。</aside>
+<aside>【2.5分（累計11.5分）】ここから、リースに固有の話題を深掘りする。まず、会計上の区分と税務上の区分の違いを見る。新リース会計基準では、同じリースの契約が、会計上は「使用権資産・リース負債を計上する」か「短期リース・少額リースとして費用にする」か、税務上は「ファイナンス（売買）」か「オペレーティング（賃貸借）」か、という異なる区分で扱われる。これが、新リース会計基準のもとで、リースに固有に出てくる点。税務は法人税と消費税で、どちらもファイナンス（売買）かオペレーティング（賃貸借）かで扱いが分かれる。動産リースは旧基準と同じファイナンス・オペレーティングの考え方で分かれ、不動産リース・実質リースは原則としてオペレーティング（賃貸借）になる。会計上の区分は、契約の種類によらず、リース期間と金額で決まる。税務上の区分は、短期リース・少額リースでも契約の要件で決まり、多くはオペレーティングになる。税務のファイナンス（売買）は、解約できないことと、リース料で物件の取得価額のほぼ全部を払うこと、いわゆるフルペイアウトの2つを満たすもの。資産の種類は問わないので、建物でもこの2つを満たせば売買になるが、多くの事務所・店舗の賃貸借や業務委託の契約は中途解約ができ、賃貸借になる。旧基準では、会計上もファイナンス・オペレーティングで分け、税務の売買・賃貸借とおおむねそろっていた。新リース会計基準で、会計上はどれも使用権資産・リース負債を計上するようになり、税務上の区分とずれた。このあと、会計上の区分で作る仕訳、固定資産システムの役割、税務上の区分で変わる法人税・消費税の順に見る。</aside>
 </section>
 
 </div>
-<nav class="nav"><a id="prev" href="05_setup.html">◀ 前へ</a><span>6 / 27</span><a href="00_目次.html">目次</a><a id="next" href="07_pl.html">次へ ▶</a></nav>
+<nav class="nav"><a id="prev" href="08_match.html">◀ 前へ</a><span>9 / 30</span><a href="00_目次.html">目次</a><a id="next" href="10_acct-class.html">次へ ▶</a></nav>
 
 <script>
 function fit() {
