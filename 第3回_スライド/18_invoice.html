@@ -1,6 +1,6 @@
 <!doctype html>
 <html lang="ja"><head><meta charset="utf-8">
-<title>27 変更リースで加わる | リース仕訳セミナー</title>
+<title>18 インボイス：貸主によって仮払消費税の額が変わる | リース仕訳セミナー</title>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@400;500;700&amp;display=swap">
 <style>
 * { margin: 0; }
@@ -21,7 +21,7 @@ x-shape[kind="arrow-down"] { clip-path: polygon(30% 0, 70% 0, 70% 60%, 100% 60%,
 .nav a:hover { background: #3C4447; }
 .nav .off { color: #5E6A6F; padding: 6px 16px; border: 1px solid #3C4447; border-radius: 8px; }
 </style>
-<style>body { counter-reset: page 26; }
+<style>body { counter-reset: page 17; }
 body { font-family: 'Noto Sans JP', 'Yu Gothic', Meiryo, Arial, sans-serif; color: #1E292E; }
 
 section { counter-increment: page; background: #F7F8F6; padding: 128px 128px 160px; display: flex; flex-direction: column; gap: 20px; }
@@ -124,21 +124,22 @@ h2 .lx { vertical-align: 8px; }
 </style>
 </head><body>
 <div class="stage">
-<section id="change" class="l2">
-<p class="eyebrow">3 リースに関係する伝票の種類</p>
-<h2>変更<span class="lx">リースで加わる</span></h2>
-<p class="lead">変更の伝票は、リースで加わる伝票の種類で、誤りでなくても、契約の変更やリース期間の見直しで使用権資産とリース負債を修正する</p>
+<section id="invoice" class="l1">
+<p class="eyebrow">1 リースの仕訳の要件｜会計上の区分と税務上の区分</p>
+<h2>インボイス：貸主によって仮払消費税の額が変わる</h2>
+<p class="lead">貸主（リース会社・家主・委託先）が適格請求書発行事業者でない場合は、仮払消費税を経過措置の割合だけ計上し、残りは費用や使用権資産などの額に含める</p>
 <table class="tbl lg">
-<tr class="hd"><th style="width:30%">場合</th><th style="width:70%">仕訳例</th></tr>
-<tr class="ra"><td>リース負債が増える<br><span style="color:#5B666B;font-size:24px">期間の延長など</span></td><td>(借) <span class="k">使用権資産［事業X］</span><br>(貸) <span class="k">リース負債［事業X］</span></td></tr>
-<tr class="ra"><td>リースの範囲を縮める<br><span style="color:#5B666B;font-size:24px">物件の一部を返すなど</span></td><td>(借) <span class="k">リース負債［事業X］</span>・<span class="k">使用権資産減価償却累計額［事業X］</span><br>(貸) <span class="k">使用権資産［事業X］</span>・<span class="o">変更による損益［事業X・製造1課］</span></td></tr>
+<tr class="hd"><th style="width:40%">貸主</th><th style="width:60%">仮払消費税の額</th></tr>
+<tr class="ra"><td>適格請求書発行事業者</td><td>課税仕入れの対価にかかる消費税の全額</td></tr>
+<tr class="ra"><td>免税事業者など<br><span style="color:#5B666B;font-size:24px">適格請求書発行事業者でない貸主</span></td><td>経過措置で、消費税の一部だけ<br><span style="color:#5B666B;font-size:24px">残りは費用や使用権資産などの額に含める</span></td></tr>
 </table>
+<p class="note">経過措置の割合は、ファイナンス（売買）は引渡し日、オペレーティング（賃貸借）は支払の都度の日で決まる</p>
 <p class="foot">リース仕訳セミナー</p>
-<aside>【1.5分（累計36.5分）】変更の伝票。契約の変更やリース期間の見直しで、リース台帳のリース負債を計算し直したときに、元帳のリース負債と使用権資産を修正する。期間の延長などでリース負債が増える場合は、使用権資産とリース負債を同じ額だけ増やす。対象の物件の一部を返すなど、リースの範囲を縮める場合は、リース負債と使用権資産を減らし、減らした使用権資産の帳簿価額と、減らしたリース負債の差を損益にする。損益が借方になることもある。第1回では、台帳の金額を直すのは訂正だけだった。リースでは、誤りではなく契約の変更でも、使用権資産とリース負債の金額が変わる。</aside>
+<aside>【1分（累計25分）】消費税の最後に、インボイス。貸主、つまりリース会社・家主・委託先が適格請求書発行事業者か、免税事業者などかで、計上できる仮払消費税の額が変わる。適格請求書発行事業者からの課税仕入れは、消費税の全額を仮払消費税にできる。免税事業者など、適格請求書発行事業者でない貸主からの課税仕入れは、経過措置で消費税の一部だけが仮払消費税になり、残りは費用や使用権資産などの額に含める。経過措置の割合は時期によって段階的に下がり、令和8年9月までは8割、令和8年10月から7割。ファイナンス（売買）は引渡し日の割合で決まり、オペレーティング（賃貸借）は支払の都度の日の割合で決まるので、長い契約では途中で割合が変わる。個人の家主から借りる不動産リースなどで、免税事業者などからの課税仕入れになることがある。</aside>
 </section>
 
 </div>
-<nav class="nav"><a id="prev" href="26_current.html">◀ 前へ</a><span>27 / 30</span><a href="00_目次.html">目次</a><a id="next" href="28_end.html">次へ ▶</a></nav>
+<nav class="nav"><a id="prev" href="17_vat-fin.html">◀ 前へ</a><span>18 / 31</span><a href="00_目次.html">目次</a><a id="next" href="19_year-end.html">次へ ▶</a></nav>
 
 <script>
 function fit() {
