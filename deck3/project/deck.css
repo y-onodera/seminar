@@ -92,3 +92,8 @@ h2 { font-size: 48px; font-weight: 700; color: #16343A; line-height: 1.2; }
 .closing .card { background: #21474E; box-shadow: none; }
 .closing .card .txt { font-size: 28px; color: #EEF3F1; }
 .figt { font-size: 26px; font-weight: 700; color: #16343A; }
+
+.lx { display: inline-block; font-size: 24px; font-weight: 500; line-height: 1.1; color: #5B666B; border: 2px solid #5B666B; border-radius: 6px; padding: 0 6px; margin-left: 10px; vertical-align: 2px; white-space: nowrap; }
+.hd .lx { color: #FBFBF8; border-color: #FBFBF8; margin-left: 0; }
+h2 .lx { vertical-align: 8px; }
+.tbl.tight td, .tbl.tight th { padding-top: .2em; padding-bottom: .2em; }

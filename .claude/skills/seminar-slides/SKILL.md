@@ -30,6 +30,7 @@ description: 固定資産仕訳セミナー（このリポジトリ）のHTMLス
   - 表：`.tbl`（余白があれば `.tbl.lg` で 28px）、見出し行 `.hd`、行の色 `.ra`・`.r1`・`.r2`、中央寄せ `.c`
   - 表のセルの中の例（「照合の単位の例：［取引先］」など）は、ルールより弱く見えるよう、灰色の小さい字にする：`<span style="color:#5B666B;font-size:24px">…</span>`。表の下の補足は `.note`
   - 図：矢印 `<x-shape kind="arrow-right" class="arr">`・`<x-shape kind="arrow-down" class="arrd">`、`.flowbox`、図の中の表の見出し `.figt`、2×2 の `.grid2`（`.gh` 見出し、`.gc` セル）
+  - 第3回の札：リースで加わるものに `<span class="lx">リースで加わる</span>`（灰色の枠線、24px。表の見出し行の中では白）。行が多い表は `.tbl.tight` で上下の余白を詰める（deck3 の deck.css だけ）
   - 表紙・最後：`section` に `cover`・`closing`。`.kicker`・`.sub`・`.badges`・`.badge`（`.b1` 1章・`.b0` 2章・`.b3` 3章・`.b2` 4章）
 - 配色の決まり（2026-11-24）
   - 緑は固定資産勘定（BS）、橙は費用・収益の勘定（PL）の意味だけに使う（強調 `.k`・`.o`、表の行 `.r1`・`.r2`）。行に色を付けるのは BS と PL を区別したいときだけで、それ以外の行は白（`.ra`）

@@ -116,17 +116,22 @@ h2 { font-size: 48px; font-weight: 700; color: #16343A; line-height: 1.2; }
 .closing .card { background: #21474E; box-shadow: none; }
 .closing .card .txt { font-size: 28px; color: #EEF3F1; }
 .figt { font-size: 26px; font-weight: 700; color: #16343A; }
+
+.lx { display: inline-block; font-size: 24px; font-weight: 500; line-height: 1.1; color: #5B666B; border: 2px solid #5B666B; border-radius: 6px; padding: 0 6px; margin-left: 10px; vertical-align: 2px; white-space: nowrap; }
+.hd .lx { color: #FBFBF8; border-color: #FBFBF8; margin-left: 0; }
+h2 .lx { vertical-align: 8px; }
+.tbl.tight td, .tbl.tight th { padding-top: .2em; padding-bottom: .2em; }
 </style>
 </head><body>
 <div class="stage">
 <section id="sync-targets" class="l1">
 <p class="eyebrow">1 リースの仕訳の要件｜① 台帳と元帳の同期</p>
 <h2>① 同期をとる対象：使用権資産・リース負債の残高を動かすもの</h2>
-<p class="lead">これらを、漏れなく仕訳にする</p>
+<p class="lead">固定資産と同じく、これらを漏れなく仕訳にする。リースでは、支払でもリース負債の残高が動く</p>
 <table class="tbl lg">
 <tr class="hd"><th style="width:14%">対象</th><th style="width:86%">残高を動かすもの</th></tr>
-<tr class="ra"><td>増加</td><td>開始、リース負債が増える変更（期間の延長など）</td></tr>
-<tr class="ra"><td>減少</td><td>支払（リース負債）、減価償却・減損（使用権資産）、終了、範囲を縮める変更</td></tr>
+<tr class="ra"><td>増加</td><td>開始、リース負債が増える変更（期間の延長など）<span class="lx">リースで加わる</span></td></tr>
+<tr class="ra"><td>減少</td><td>支払（リース負債）<span class="lx">リースで加わる</span>、減価償却・減損（使用権資産）、終了、範囲を縮める変更</td></tr>
 <tr class="ra"><td>振替</td><td>台帳で資産の種類・セグメントを変更したときの、勘定科目・セグメントの付け替え</td></tr>
 <tr class="ra"><td>訂正</td><td>過年度の計上漏れ・金額の誤りを台帳で訂正したときの、残高の訂正</td></tr>
 <tr class="ra"><td>取消</td><td>誤って登録した取引を台帳で取り消したときの、仕訳の取消</td></tr>
