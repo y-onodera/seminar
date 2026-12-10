@@ -1,6 +1,6 @@
 <!doctype html>
 <html lang="ja"><head><meta charset="utf-8">
-<title>26 短期リース・少額リース | リース仕訳セミナー</title>
+<title>26 終了 | リース仕訳セミナー</title>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@400;500;700&amp;display=swap">
 <style>
 * { margin: 0; }
@@ -124,21 +124,22 @@ h2 .lx { vertical-align: 8px; }
 </style>
 </head><body>
 <div class="stage">
-<section id="short" class="l2">
+<section id="end" class="l2">
 <p class="eyebrow">3 リースに関係する伝票の種類</p>
-<h2>短期リース・少額リース</h2>
-<p class="lead">短期リース・少額リースの伝票は、リース料を支払の都度費用として計上し、ほかの費用と分けて集計できるようにする</p>
+<h2>終了</h2>
+<p class="lead">終了の伝票は、固定資産の除却・売却に当たり、使用権資産とリース負債を消す。終わり方によって、仕訳の形が変わる</p>
 <table class="tbl lg">
-<tr class="hd"><th style="width:30%">伝票</th><th style="width:70%">仕訳例</th></tr>
-<tr class="ra"><td>短期リース・少額リース</td><td>(借) <span class="o">賃借料［事業X・製造1課］</span>・仮払消費税［課税仕入］<br>(貸) <span class='u'>未払金［取引先：リース会社］</span></td></tr>
+<tr class="hd"><th style="width:22%">終わり方</th><th style="width:14%">固定資産では</th><th style="width:64%">仕訳例</th></tr>
+<tr class="ra"><td>満了（物件を返す）</td><td>除却</td><td>(借) <span class="k">使用権資産減価償却累計額［事業X］</span><br>(貸) <span class="k">使用権資産［事業X］</span></td></tr>
+<tr class="ra"><td>解約</td><td>売却・除却</td><td>(借) <span class="k">リース負債［事業X］</span>・<span class="k">使用権資産減価償却累計額［事業X］</span>・<span class="o">解約損益［事業X・製造1課］</span><br>(貸) <span class="k">使用権資産［事業X］</span>・<span class='u'>未払金［取引先：リース会社］</span></td></tr>
+<tr class="ra"><td>買取（物件を買い取る）</td><td>振替</td><td>(借) <span class="k">機械装置［事業X］</span>・<span class="k">使用権資産減価償却累計額［事業X］</span><br>(貸) <span class="k">使用権資産［事業X］</span>・<span class="k">減価償却累計額［事業X］</span></td></tr>
 </table>
-<p class="note">債権・債務まで計上する場合の例</p>
 <p class="foot">リース仕訳セミナー</p>
-<aside>【1分（累計34.5分）】短期リース・少額リースの伝票。使用権資産とリース負債を計上しないので、①の台帳と同期をとる残高はない。②の費用の計上と、③の照合だけが関わる。費用は、資産を使う部門などのセグメントで計上する。勘定科目は、消し込む支払リース料と分けるため、賃借料などの例で示している。固定資産システムで作ることも、固定資産システムでは扱わず債権・債務管理システムで費用として計上することもある。相手のシステムで計上する場合も、使用権資産・リース負債を計上しないので、費用を消し込む形の消し込みはしない。税務上の区分は短期リース・少額リースでも契約の要件で決まるが、会計も支払の都度費用なので、法人税の組み替えはない。</aside>
+<aside>【1.5分（累計35分）】終了の伝票。使用権資産とリース負債を消す伝票で、終わり方によって形が変わる。満了で物件を返す場合は、リース負債は最後の支払で0になっており、使用権資産も減価償却を終えているので、使用権資産と累計額を消すだけになる。第1回の除却に近い。解約では、リース負債の残りと、解約金の未払金、使用権資産の帳簿価額の差が解約損益になる。解約損益が貸方になることもある。解約金の未払金は、支払と同じく相手のシステムとの照合の対象になる。買取では、使用権資産を所有する資産、たとえば機械装置へ振り替え、その後は固定資産台帳で第1回の固定資産として扱う。リース台帳から消した残高と、固定資産台帳に加えた残高が一致していないと、どちらかの台帳と元帳が一致しなくなる。購入代金の支払は、支払の伝票と同じ形。</aside>
 </section>
 
 </div>
-<nav class="nav"><a id="prev" href="25_end.html">◀ 前へ</a><span>26 / 27</span><a href="00_目次.html">目次</a><a id="next" href="27_closing.html">次へ ▶</a></nav>
+<nav class="nav"><a id="prev" href="25_change.html">◀ 前へ</a><span>26 / 28</span><a href="00_目次.html">目次</a><a id="next" href="27_short.html">次へ ▶</a></nav>
 
 <script>
 function fit() {

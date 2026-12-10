@@ -1,6 +1,6 @@
 <!doctype html>
 <html lang="ja"><head><meta charset="utf-8">
-<title>15 決算整理仕訳：流動への振替と未払利息 | リース仕訳セミナー</title>
+<title>25 変更リースで加わる | リース仕訳セミナー</title>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@400;500;700&amp;display=swap">
 <style>
 * { margin: 0; }
@@ -21,7 +21,7 @@ x-shape[kind="arrow-down"] { clip-path: polygon(30% 0, 70% 0, 70% 60%, 100% 60%,
 .nav a:hover { background: #3C4447; }
 .nav .off { color: #5E6A6F; padding: 6px 16px; border: 1px solid #3C4447; border-radius: 8px; }
 </style>
-<style>body { counter-reset: page 14; }
+<style>body { counter-reset: page 24; }
 body { font-family: 'Noto Sans JP', 'Yu Gothic', Meiryo, Arial, sans-serif; color: #1E292E; }
 
 section { counter-increment: page; background: #F7F8F6; padding: 128px 128px 160px; display: flex; flex-direction: column; gap: 20px; }
@@ -124,22 +124,21 @@ h2 .lx { vertical-align: 8px; }
 </style>
 </head><body>
 <div class="stage">
-<section id="year-end" class="l1">
-<p class="eyebrow">1 リースの仕訳の要件｜決算整理仕訳</p>
-<h2>決算整理仕訳：流動への振替と未払利息</h2>
-<p class="lead">決算書を作るために、決算時にリース負債の流動への振替と未払利息を計上し、翌期首に振り戻す。台帳と同期をとるリース負債の残高は動かさない</p>
+<section id="change" class="l2">
+<p class="eyebrow">3 リースに関係する伝票の種類</p>
+<h2>変更<span class="lx">リースで加わる</span></h2>
+<p class="lead">変更の伝票は、リースで加わる伝票の種類で、誤りでなくても、契約の変更やリース期間の見直しで使用権資産とリース負債を修正する</p>
 <table class="tbl lg">
-<tr class="hd"><th style="width:16%">決算整理仕訳</th><th style="width:38%">決算時</th><th style="width:20%">翌期首</th><th style="width:26%">目的</th></tr>
-<tr class="r1"><td>流動への振替</td><td>(借) <span class="k">リース負債</span><br>(貸) <span class="k">リース負債（流動）</span><br><span style="color:#5B666B;font-size:24px">1年以内に支払う分</span></td><td>振り戻す</td><td>決算書の流動・固定の表示</td></tr>
-<tr class="r2"><td>未払利息</td><td>(借) <span class="o">支払利息</span><br>(貸) 未払利息<br><span style="color:#5B666B;font-size:24px">前回の支払日から決算日までの利息</span></td><td>振り戻す</td><td>支払利息を、発生した会計期間に計上する（②）</td></tr>
+<tr class="hd"><th style="width:30%">場合</th><th style="width:70%">仕訳例</th></tr>
+<tr class="ra"><td>リース負債が増える<br><span style="color:#5B666B;font-size:24px">期間の延長など</span></td><td>(借) <span class="k">使用権資産［事業X］</span><br>(貸) <span class="k">リース負債［事業X］</span></td></tr>
+<tr class="ra"><td>リースの範囲を縮める<br><span style="color:#5B666B;font-size:24px">物件の一部を返すなど</span></td><td>(借) <span class="k">リース負債［事業X］</span>・<span class="k">使用権資産減価償却累計額［事業X］</span><br>(貸) <span class="k">使用権資産［事業X］</span>・<span class="o">変更による損益［事業X・製造1課］</span></td></tr>
 </table>
-<p class="note">支払日と決算日が同じなら、未払利息は出ない</p>
 <p class="foot">リース仕訳セミナー</p>
-<aside>【1.5分（累計22分）】決算整理仕訳。決算書を作るために、決算時に作り、翌期首に振り戻す仕訳が2つある。1つ目は流動への振替。決算時に、その時点のリース負債の残高のうち1年以内に支払う分を、リース台帳の支払の予定から出してリース負債（流動）へ振り替え、決算書を作る。翌期首に振り戻し、残高の管理と期中の支払はリース負債で行う。決算書の見せ方のための振替で、台帳と同期をとる残高は動かない。2つ目は未払利息。リース料を後払いにする契約などで、支払日と決算日が異なると、前回の支払日から決算日までの利息は、支払日が来ていなくても決算日までに発生している。この経過利息を、決算整理仕訳として支払利息と未払利息に計上し、翌期首に振り戻す。リースの会計基準の適用指針の設例、リース料が後払いとなる場合も、この形。②の、支払利息を正しい会計期間に計上するための仕訳。支払日と決算日が同じなら出ない。金額は、リース台帳の支払の予定と利息の計算から出す。四半期など、決算のたびに同じ振替・計上と振り戻しを作る。振り戻しが漏れると、翌期のリース負債・支払利息が台帳と一致しなくなる。支払利息を月末ごとに未払利息として計上する運用もあり、その場合は支払の伝票で未払利息を減らす。</aside>
+<aside>【1.5分（累計33.5分）】変更の伝票。契約の変更やリース期間の見直しで、リース台帳のリース負債を計算し直したときに、元帳のリース負債と使用権資産を修正する。期間の延長などでリース負債が増える場合は、使用権資産とリース負債を同じ額だけ増やす。対象の物件の一部を返すなど、リースの範囲を縮める場合は、リース負債と使用権資産を減らし、減らした使用権資産の帳簿価額と、減らしたリース負債の差を損益にする。損益が借方になることもある。第1回では、台帳の金額を直すのは訂正だけだった。リースでは、誤りではなく契約の変更でも、使用権資産とリース負債の金額が変わる。</aside>
 </section>
 
 </div>
-<nav class="nav"><a id="prev" href="14_invoice.html">◀ 前へ</a><span>15 / 27</span><a href="00_目次.html">目次</a><a id="next" href="16_group.html">次へ ▶</a></nav>
+<nav class="nav"><a id="prev" href="24_current.html">◀ 前へ</a><span>25 / 28</span><a href="00_目次.html">目次</a><a id="next" href="26_end.html">次へ ▶</a></nav>
 
 <script>
 function fit() {
