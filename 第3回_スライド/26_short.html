@@ -1,6 +1,6 @@
 <!doctype html>
 <html lang="ja"><head><meta charset="utf-8">
-<title>26 流動への振替と振り戻し（決算）リースで加わる | リース仕訳セミナー</title>
+<title>26 短期リース・少額リース | リース仕訳セミナー</title>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@400;500;700&amp;display=swap">
 <style>
 * { margin: 0; }
@@ -124,22 +124,21 @@ h2 .lx { vertical-align: 8px; }
 </style>
 </head><body>
 <div class="stage">
-<section id="current" class="l2">
+<section id="short" class="l2">
 <p class="eyebrow">3 リースに関係する伝票の種類</p>
-<h2>流動への振替と振り戻し（決算）<span class="lx">リースで加わる</span></h2>
-<p class="lead">流動への振替と振り戻しの伝票は、リースで加わる伝票の種類で、決算書の流動・固定の表示のために決算時に作り翌期首に戻す。台帳と同期をとるリース負債の残高は動かさない</p>
+<h2>短期リース・少額リース</h2>
+<p class="lead">短期リース・少額リースの伝票は、リース料を支払の都度費用として計上し、ほかの費用と分けて集計できるようにする</p>
 <table class="tbl lg">
-<tr class="hd"><th style="width:30%">時点</th><th style="width:70%">仕訳例</th></tr>
-<tr class="ra"><td>決算</td><td>(借) <span class="k">リース負債［事業X］</span><br>(貸) <span class="k">リース負債（流動）［事業X］</span></td></tr>
-<tr class="ra"><td>翌期首</td><td>(借) <span class="k">リース負債（流動）［事業X］</span><br>(貸) <span class="k">リース負債［事業X］</span></td></tr>
+<tr class="hd"><th style="width:30%">伝票</th><th style="width:70%">仕訳例</th></tr>
+<tr class="ra"><td>短期リース・少額リース</td><td>(借) <span class="o">賃借料［事業X・製造1課］</span>・仮払消費税［課税仕入］<br>(貸) <span class='u'>未払金［取引先：リース会社］</span></td></tr>
 </table>
-<p class="note">台帳の残高は動かない。1年以内に支払う分は、リース台帳の支払の予定から出す</p>
+<p class="note">債権・債務まで計上する場合の例</p>
 <p class="foot">リース仕訳セミナー</p>
-<aside>【0.5分（累計35分）】流動への振替と振り戻しの伝票。決算書の流動・固定の表示のための振替。決算時に、その時点のリース負債の残高のうち1年以内に支払う分を、リース台帳の支払の予定から出してリース負債（流動）へ振り替え、決算書を作る。翌期首に振り戻し、残高の管理と期中の支払はリース負債で行う。第1回の振替は、台帳で資産の種類・セグメントを変更したときの付け替えだったが、流動への振替では台帳の残高は動かない。決算書の見せ方のための仕訳。振り戻しが漏れると、翌期のリース負債の残高が台帳と一致しなくなる。四半期など、決算のたびに同じ振替と振り戻しを作る。</aside>
+<aside>【1分（累計34.5分）】短期リース・少額リースの伝票。使用権資産とリース負債を計上しないので、①の台帳と同期をとる残高はない。②の費用の計上と、③の照合だけが関わる。費用は、資産を使う部門などのセグメントで計上する。勘定科目は、消し込む支払リース料と分けるため、賃借料などの例で示している。固定資産システムで作ることも、固定資産システムでは扱わず債権・債務管理システムで費用として計上することもある。相手のシステムで計上する場合も、使用権資産・リース負債を計上しないので、費用を消し込む形の消し込みはしない。税務上の区分は短期リース・少額リースでも契約の要件で決まるが、会計も支払の都度費用なので、法人税の組み替えはない。</aside>
 </section>
 
 </div>
-<nav class="nav"><a id="prev" href="25_dep.html">◀ 前へ</a><span>26 / 30</span><a href="00_目次.html">目次</a><a id="next" href="27_change.html">次へ ▶</a></nav>
+<nav class="nav"><a id="prev" href="25_end.html">◀ 前へ</a><span>26 / 27</span><a href="00_目次.html">目次</a><a id="next" href="27_closing.html">次へ ▶</a></nav>
 
 <script>
 function fit() {

@@ -1,6 +1,6 @@
 <!doctype html>
 <html lang="ja"><head><meta charset="utf-8">
-<title>16 消費税の行の分担例：ファイナンス（売買） | リース仕訳セミナー</title>
+<title>23 流動への振替と振り戻し（決算）リースで加わる | リース仕訳セミナー</title>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@400;500;700&amp;display=swap">
 <style>
 * { margin: 0; }
@@ -21,7 +21,7 @@ x-shape[kind="arrow-down"] { clip-path: polygon(30% 0, 70% 0, 70% 60%, 100% 60%,
 .nav a:hover { background: #3C4447; }
 .nav .off { color: #5E6A6F; padding: 6px 16px; border: 1px solid #3C4447; border-radius: 8px; }
 </style>
-<style>body { counter-reset: page 15; }
+<style>body { counter-reset: page 22; }
 body { font-family: 'Noto Sans JP', 'Yu Gothic', Meiryo, Arial, sans-serif; color: #1E292E; }
 
 section { counter-increment: page; background: #F7F8F6; padding: 128px 128px 160px; display: flex; flex-direction: column; gap: 20px; }
@@ -124,22 +124,22 @@ h2 .lx { vertical-align: 8px; }
 </style>
 </head><body>
 <div class="stage">
-<section id="vat-fin" class="l1">
-<p class="eyebrow">1 リースの仕訳の要件｜会計上の区分と税務上の区分</p>
-<h2>消費税の行の分担例：ファイナンス（売買）</h2>
-<p class="lead">仮払消費税は開始の伝票でまとめて計上し、毎回の支払は課税仕入にせず、開始時のリース債務（消費税の分）を減らす</p>
-<table class="tbl">
-<tr class="hd"><th style="width:20%">分担の形</th><th style="width:36%">開始の伝票</th><th style="width:44%">毎回の支払</th></tr>
-<tr class="ra"><td>債権・債務まで計上する</td><td>固定資産システム：<br>(借) 使用権資産 (貸) リース負債<br>(借) <b>仮払消費税［課税仕入］</b> (貸) リース債務</td><td>固定資産システム：<br>(借) リース負債・支払利息・リース債務<span style="color:#5B666B;font-size:24px">（消費税の分）</span> (貸) <span class="u">未払金</span><br>相手のシステム：<br>(借) <span class="u">未払金</span> (貸) 預金</td></tr>
-<tr class="ra"><td>仮勘定で相殺する<br>費用を消し込む</td><td>固定資産システム：<br>(借) 使用権資産 (貸) リース負債<br>どちらかのシステム：<br>(借) <b>仮払消費税［課税仕入］</b> (貸) リース債務</td><td>固定資産システム：<br>(借) リース負債・支払利息 (貸) <span class="u">リース料仮勘定</span>（または支払リース料）<br>相手のシステム：<br>(借) <span class="u">リース料仮勘定</span>（または支払リース料）・リース債務<span style="color:#5B666B;font-size:24px">（消費税の分）</span> (貸) 未払金</td></tr>
+<section id="current" class="l2">
+<p class="eyebrow">3 リースに関係する伝票の種類</p>
+<h2>流動への振替と振り戻し（決算）<span class="lx">リースで加わる</span></h2>
+<p class="lead">流動への振替と振り戻しの伝票は、リースで加わる伝票の種類で、決算書の流動・固定の表示のために決算時に作り翌期首に戻す。台帳と同期をとるリース負債の残高は動かさない</p>
+<table class="tbl lg">
+<tr class="hd"><th style="width:30%">時点</th><th style="width:70%">仕訳例</th></tr>
+<tr class="ra"><td>決算</td><td>(借) <span class="k">リース負債［事業X］</span><br>(貸) <span class="k">リース負債（流動）［事業X］</span></td></tr>
+<tr class="ra"><td>翌期首</td><td>(借) <span class="k">リース負債（流動）［事業X］</span><br>(貸) <span class="k">リース負債［事業X］</span></td></tr>
 </table>
-<p class="note">リース料仮勘定・支払リース料の行は課税仕入にしない。［税区分］を書いていない行は対象外</p>
+<p class="note">台帳の残高は動かない。1年以内に支払う分は、リース台帳の支払の予定から出す</p>
 <p class="foot">リース仕訳セミナー</p>
-<aside>【1.5分（累計24分）】ファイナンス、つまり売買の場合の分担例。仮払消費税は開始の伝票でまとめて計上する。課税仕入れの対価は、利息相当額を含む契約上のリース料総額。毎回の支払は課税仕入にせず、消費税の分は開始時に計上したリース債務を減らす。債権・債務まで計上する形では、固定資産システムが開始の伝票で、使用権資産とリース負債に加えて、仮払消費税とリース債務を作る。毎回の支払は、固定資産システムがリース負債・支払利息とリース債務（消費税の分）の減少、未払金を作り、相手のシステムは未払金を払う。仮勘定で相殺する形と費用を消し込む形では、開始時の仮払消費税とリース債務は、固定資産システムが作ることも、支払明細書を受けた相手のシステムが作ることもある。毎回の支払では、相手のシステムが、リース料仮勘定または支払リース料と、消費税の分のリース債務の減少を計上し、どの行も課税仕入にしない。売買のリースも、リース会社は消費税を毎回のリース料に含めて請求する。相手のシステムが請求書のとおり毎回の支払を課税仕入にすると、開始時の控除と二重になるので、契約ごとの税務上の区分を相手のシステムにも渡す。開始時のリース債務（消費税の分）はリース期間にわたって払うので、1年を超えて払う分を長期と短期に分けて表示することもある。</aside>
+<aside>【0.5分（累計30.5分）】流動への振替と振り戻しの伝票。決算書の流動・固定の表示のための振替。決算時に、その時点のリース負債の残高のうち1年以内に支払う分を、リース台帳の支払の予定から出してリース負債（流動）へ振り替え、決算書を作る。翌期首に振り戻し、残高の管理と期中の支払はリース負債で行う。第1回の振替は、台帳で資産の種類・セグメントを変更したときの付け替えだったが、流動への振替では台帳の残高は動かない。決算書の見せ方のための仕訳。振り戻しが漏れると、翌期のリース負債の残高が台帳と一致しなくなる。四半期など、決算のたびに同じ振替と振り戻しを作る。</aside>
 </section>
 
 </div>
-<nav class="nav"><a id="prev" href="15_vat-op.html">◀ 前へ</a><span>16 / 30</span><a href="00_目次.html">目次</a><a id="next" href="17_invoice.html">次へ ▶</a></nav>
+<nav class="nav"><a id="prev" href="22_dep.html">◀ 前へ</a><span>23 / 27</span><a href="00_目次.html">目次</a><a id="next" href="24_change.html">次へ ▶</a></nav>
 
 <script>
 function fit() {
