@@ -127,15 +127,15 @@ h2 .lx { vertical-align: 8px; }
 <section id="group-trace" class="l1">
 <p class="eyebrow">1 リースの仕訳の要件｜グループ会社から借りるリース</p>
 <h2>連結での消去：グループ内のリースを見分ける</h2>
-<p class="lead">グループ会社からのサブリースが多い会社では、借手の仕訳の中から、グループ内のリースの仕訳をグループ外のリースと見分けられるようにする。見分けたグループ内の分だけを集計して、消去の金額にする</p>
+<p class="lead">グループ会社からのサブリースが多い会社では、借手の仕訳の中から、グループ内のリースの仕訳をグループ外のリースと見分けられる必要がある</p>
 <table class="tbl lg">
-<tr class="hd"><th style="width:22%">貸主</th><th style="width:14%">伝票</th><th style="width:46%">借手の仕訳</th><th style="width:18%" class="c">連結で</th></tr>
-<tr class="r1"><td rowspan="3">A社<br><span style="color:#5B666B;font-size:24px">グループ会社</span></td><td>開始</td><td>(借) 使用権資産 (貸) リース負債 49,318 <span style="color:#2E6E8E;font-size:22px">［関係会社：A社］</span></td><td rowspan="3" class="c"><b>消去する</b></td></tr>
-<tr class="r1"><td>減価償却</td><td>(借) 減価償却費 (貸) 累計額 9,864 <span style="color:#2E6E8E;font-size:22px">［関係会社：A社］</span></td></tr>
-<tr class="r1"><td>支払</td><td>(借) リース負債・支払利息 (貸) 未払金 <span style="color:#2E6E8E;font-size:22px">［関係会社：A社］</span></td></tr>
-<tr class="ra"><td rowspan="3">リース会社X<br><span style="color:#5B666B;font-size:24px">グループ外</span></td><td>開始</td><td>(借) 使用権資産 (貸) リース負債 30,000</td><td rowspan="3" class="c">残す</td></tr>
-<tr class="ra"><td>減価償却</td><td>(借) 減価償却費 (貸) 累計額 6,000</td></tr>
-<tr class="ra"><td>支払</td><td>(借) リース負債・支払利息 (貸) 未払金</td></tr>
+<tr class="hd"><th style="width:14%">伝票</th><th style="width:48%">借手の仕訳</th><th style="width:22%">貸主</th><th style="width:16%" class="c">連結で</th></tr>
+<tr class="r1"><td rowspan="2" style="background:#FDFDFB">開始</td><td>(借) 使用権資産 (貸) リース負債 49,318 <span style="color:#2E6E8E;font-size:22px">［関係会社：A社］</span></td><td>A社 <span style="color:#5B666B;font-size:24px">グループ会社</span></td><td class="c"><b>消去する</b></td></tr>
+<tr class="ra"><td>(借) 使用権資産 (貸) リース負債 30,000</td><td>リース会社X <span style="color:#5B666B;font-size:24px">グループ外</span></td><td class="c">残す</td></tr>
+<tr class="r1"><td rowspan="2" style="background:#FDFDFB">減価償却</td><td>(借) 減価償却費 (貸) 累計額 9,864 <span style="color:#2E6E8E;font-size:22px">［関係会社：A社］</span></td><td>A社 <span style="color:#5B666B;font-size:24px">グループ会社</span></td><td class="c"><b>消去する</b></td></tr>
+<tr class="ra"><td>(借) 減価償却費 (貸) 累計額 6,000</td><td>リース会社X <span style="color:#5B666B;font-size:24px">グループ外</span></td><td class="c">残す</td></tr>
+<tr class="r1"><td rowspan="2" style="background:#FDFDFB">支払</td><td>(借) リース負債・支払利息 (貸) 未払金 <span style="color:#2E6E8E;font-size:22px">［関係会社：A社］</span></td><td>A社 <span style="color:#5B666B;font-size:24px">グループ会社</span></td><td class="c"><b>消去する</b></td></tr>
+<tr class="ra"><td>(借) リース負債・支払利息 (貸) 未払金</td><td>リース会社X <span style="color:#5B666B;font-size:24px">グループ外</span></td><td class="c">残す</td></tr>
 </table>
 <p class="foot">リース仕訳セミナー</p>
 <aside>【1分（累計26分）】グループ会社からのサブリースが多い会社を前提に話す。借手のリース台帳には、グループ会社から借りるリースと、リース会社などグループ外から借りるリースが混ざって載り、仕訳も同じ勘定に計上される。連結で消去するのはグループ内のリースだけで、グループ外のリースは連結でも残る。表は、グループ会社A社から借りるリースと、グループ外のリース会社Xから借りるリースの仕訳を並べた。勘定科目は同じなので、勘定科目の残高だけでは見分けられない。開始から終了までのどの伝票でも、グループ内のリースの仕訳を見分けられれば、A社の分だけを、使用権資産・使用権資産減価償却累計額・リース負債の残高と、減価償却費・支払利息・支払ったリース料に集計して、前の枚の消去の仕訳の金額にできる。見分けられない伝票があると、その伝票の金額が消去から漏れ、連結の使用権資産・リース負債・費用が残る。表では見分けの印に［関係会社］を付けたが、見分け方は、［関係会社］を入れることも、［参照番号］の契約番号からリース台帳でグループ内のリースかを引くこともある。貸手の契約と対応づけるため、［参照番号］に貸手と共通の契約番号を入れることも、リース台帳に貸手の契約番号を持たせることもある。</aside>
