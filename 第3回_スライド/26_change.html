@@ -1,6 +1,6 @@
 <!doctype html>
 <html lang="ja"><head><meta charset="utf-8">
-<title>22 支払のケーススタディ：システムの役割分担 | リース仕訳セミナー</title>
+<title>26 変更リースで加わる | リース仕訳セミナー</title>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@400;500;700&amp;display=swap">
 <style>
 * { margin: 0; }
@@ -21,7 +21,7 @@ x-shape[kind="arrow-down"] { clip-path: polygon(30% 0, 70% 0, 70% 60%, 100% 60%,
 .nav a:hover { background: #3C4447; }
 .nav .off { color: #5E6A6F; padding: 6px 16px; border: 1px solid #3C4447; border-radius: 8px; }
 </style>
-<style>body { counter-reset: page 21; }
+<style>body { counter-reset: page 25; }
 body { font-family: 'Noto Sans JP', 'Yu Gothic', Meiryo, Arial, sans-serif; color: #1E292E; }
 
 section { counter-increment: page; background: #F7F8F6; padding: 128px 128px 160px; display: flex; flex-direction: column; gap: 20px; }
@@ -124,24 +124,21 @@ h2 .lx { vertical-align: 8px; }
 </style>
 </head><body>
 <div class="stage">
-<section id="payment-case" class="l2">
+<section id="change" class="l2">
 <p class="eyebrow">3 リースに関係する伝票の種類</p>
-<h2>支払のケーススタディ：システムの役割分担</h2>
-<p class="lead">リースごとに、支払をどのシステムが計上し、固定資産システムが何を作るかを見る</p>
-<table class="tbl">
-<tr class="hd"><th style="width:24%">リース・ケース</th><th style="width:30%">相手のシステムの仕訳</th><th style="width:26%">固定資産システムの仕訳</th><th style="width:20%">照合の対象</th></tr>
-<tr class="ra"><td>動産リース<br><span style="color:#5B666B;font-size:24px">支払の予定から作る</span></td><td>債権・債務管理<br>(借) <span class="u">未払金</span> (貸) 預金</td><td>(借) リース負債・支払利息・仮払消費税 (貸) <span class="u">未払金</span></td><td><span class="u">未払金</span><br><span style="color:#5B666B;font-size:24px">［取引先］</span></td></tr>
-<tr class="ra"><td>動産リース<br><span style="color:#5B666B;font-size:24px">口座振替の請求</span></td><td>債権・債務管理<br>(借) <span class="u">支払リース料</span>・仮払消費税 (貸) 未払金</td><td>(借) リース負債・支払利息 (貸) <span class="u">支払リース料</span></td><td><span class="u">支払リース料</span><br><span style="color:#5B666B;font-size:24px">［取引先］×［参照番号］</span></td></tr>
-<tr class="ra"><td>不動産リース<br><span style="color:#5B666B;font-size:24px">本社・店舗</span></td><td>賃貸借契約管理<br>(借) <span class="u">リース料仮勘定</span>・共益費など (貸) 未払金</td><td>(借) リース負債・支払利息 (貸) <span class="u">リース料仮勘定</span></td><td><span class="u">リース料仮勘定</span><br><span style="color:#5B666B;font-size:24px">［参照番号］×［税区分］</span></td></tr>
-<tr class="ra"><td>不動産リース<br><span style="color:#5B666B;font-size:24px">社宅・駐車場など</span></td><td>経費管理<br>(借) <span class="u">支払家賃</span>・仮払消費税 (貸) 未払金</td><td>(借) リース負債・支払利息 (貸) <span class="u">支払家賃</span></td><td><span class="u">支払家賃</span><br><span style="color:#5B666B;font-size:24px">［取引先］×［参照番号］</span></td></tr>
-<tr class="ra"><td>実質リース<br><span style="color:#5B666B;font-size:24px">委託料の請求書</span></td><td>購買管理・債権・債務管理<br>(借) <span class="u">外注費</span>・仮払消費税 (貸) 未払金</td><td>(借) リース負債・支払利息 (貸) <span class="u">外注費</span>（リースの分）</td><td><span class="u">外注費</span><br><span style="color:#5B666B;font-size:24px">［取引先］×［参照番号］</span></td></tr>
+<h2>変更<span class="lx">リースで加わる</span></h2>
+<p class="lead">変更の伝票は、リースで加わる伝票の種類で、誤りでなくても、契約の変更やリース期間の見直しで使用権資産とリース負債を修正する</p>
+<table class="tbl lg">
+<tr class="hd"><th style="width:30%">場合</th><th style="width:70%">仕訳例</th></tr>
+<tr class="ra"><td>リース負債が増える<br><span style="color:#5B666B;font-size:24px">期間の延長など</span></td><td>(借) <span class="k">使用権資産［事業X］</span><br>(貸) <span class="k">リース負債［事業X］</span></td></tr>
+<tr class="ra"><td>リースの範囲を縮める<br><span style="color:#5B666B;font-size:24px">物件の一部を返すなど</span></td><td>(借) <span class="k">リース負債［事業X］</span>・<span class="k">使用権資産減価償却累計額［事業X］</span><br>(貸) <span class="k">使用権資産［事業X］</span>・<span class="o">変更による損益［事業X・製造1課］</span></td></tr>
 </table>
 <p class="foot">リース仕訳セミナー</p>
-<aside>【2分（累計31.5分）】支払のケーススタディ。リースごとに、支払をどのシステムが計上し、固定資産システムが何を作るかを見る。1つ目は動産リースで、リース会社への定額の支払を、リース台帳の支払の予定から固定資産システムが作る、債権・債務まで計上する形。債権・債務管理システムは未払金を預金で消し込み、照合の対象は未払金。2つ目は動産リースで、口座振替の請求を債権・債務管理で支払リース料として計上する、費用を消し込む形。固定資産システムは支払リース料を消し込み、リース負債・支払利息を計上する。3つ目は不動産リースで、本社・店舗の家賃・共益費・歩合賃料を、賃貸借契約管理システムが支払のパターンで計上する、仮勘定で相殺する形。賃貸借契約管理システムは、リース料仮勘定［課税仕入］・共益費・支払賃料（歩合）・仮払消費税を計上し、固定資産システムはリース料仮勘定をリース負債・支払利息で相殺する。4つ目は不動産リースで、社宅・小規模の事務所・駐車場の家賃を、経費管理システム、つまり経費精算や支払依頼で支払家賃として計上し、固定資産システムが消し込む形。5つ目は実質リースで、委託料の請求書を購買管理・債権・債務管理で外注費として計上し、固定資産システムがリースの分だけを消し込む。役務の分の外注費は相手のシステムの計上のまま残す。本資料では、物件・店舗の賃貸借契約と家賃の支払を管理するシステムを「賃貸借契約管理システム」、経費精算や支払依頼で費用を計上するシステムを「経費管理システム」と呼ぶ。支払家賃は、経費管理などで家賃として計上し、消し込む費用で、支払リース料と同じ役割。動産リースの行は賃貸借に当たる契約の例で、売買に当たる契約は毎回の支払を課税仕入にしない。賃貸借契約管理システムが、使用権資産・リース負債の計算と仕訳まで作ることもあり、その場合は固定資産システムはそのリースの仕訳を作らない。経費管理で計上する家賃のうち、短期リース・少額リースに当たるものは消し込まない。照合の単位の［参照番号］は契約番号と支払の回で、相手のシステムの計上に契約番号がないと、消し込む対象を特定できない。</aside>
+<aside>【1.5分（累計35分）】変更の伝票。契約の変更やリース期間の見直しで、リース台帳のリース負債を計算し直したときに、元帳のリース負債と使用権資産を修正する。期間の延長などでリース負債が増える場合は、使用権資産とリース負債を同じ額だけ増やす。対象の物件の一部を返すなど、リースの範囲を縮める場合は、リース負債と使用権資産を減らし、減らした使用権資産の帳簿価額と、減らしたリース負債の差を損益にする。損益が借方になることもある。第1回では、台帳の金額を直すのは訂正だけだった。リースでは、誤りではなく契約の変更でも、使用権資産とリース負債の金額が変わる。</aside>
 </section>
 
 </div>
-<nav class="nav"><a id="prev" href="21_payment.html">◀ 前へ</a><span>22 / 28</span><a href="00_目次.html">目次</a><a id="next" href="23_dep.html">次へ ▶</a></nav>
+<nav class="nav"><a id="prev" href="25_current.html">◀ 前へ</a><span>26 / 29</span><a href="00_目次.html">目次</a><a id="next" href="27_end.html">次へ ▶</a></nav>
 
 <script>
 function fit() {
