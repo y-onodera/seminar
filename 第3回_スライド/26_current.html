@@ -1,6 +1,6 @@
 <!doctype html>
 <html lang="ja"><head><meta charset="utf-8">
-<title>23 開始 | リース仕訳セミナー</title>
+<title>26 流動への振替と振り戻し（決算）リースで加わる | リース仕訳セミナー</title>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@400;500;700&amp;display=swap">
 <style>
 * { margin: 0; }
@@ -21,7 +21,7 @@ x-shape[kind="arrow-down"] { clip-path: polygon(30% 0, 70% 0, 70% 60%, 100% 60%,
 .nav a:hover { background: #3C4447; }
 .nav .off { color: #5E6A6F; padding: 6px 16px; border: 1px solid #3C4447; border-radius: 8px; }
 </style>
-<style>body { counter-reset: page 22; }
+<style>body { counter-reset: page 25; }
 body { font-family: 'Noto Sans JP', 'Yu Gothic', Meiryo, Arial, sans-serif; color: #1E292E; }
 
 section { counter-increment: page; background: #F7F8F6; padding: 128px 128px 160px; display: flex; flex-direction: column; gap: 20px; }
@@ -124,22 +124,22 @@ h2 .lx { vertical-align: 8px; }
 </style>
 </head><body>
 <div class="stage">
-<section id="start" class="l2">
+<section id="current" class="l2">
 <p class="eyebrow">3 リースに関係する伝票の種類</p>
-<h2>開始</h2>
-<p class="lead">開始の伝票は、固定資産の取得と同じく資産（使用権資産）を計上する。リースでは、相手勘定がリース負債になり、リース負債も台帳と同期をとる</p>
+<h2>流動への振替と振り戻し（決算）<span class="lx">リースで加わる</span></h2>
+<p class="lead">流動への振替と振り戻しの伝票は、リースで加わる伝票の種類で、決算書の流動・固定の表示のために決算時に作り翌期首に戻す。台帳と同期をとるリース負債の残高は動かさない</p>
 <table class="tbl lg">
-<tr class="hd"><th style="width:34%">場合</th><th style="width:66%">仕訳例</th></tr>
-<tr class="ra"><td>開始</td><td>(借) <span class="k">使用権資産［事業X］</span><br>(貸) <span class="k">リース負債［事業X］</span></td></tr>
-<tr class="ra"><td>加わる行の例</td><td>(借) 使用権資産<br>(貸) リース負債・前払リース料・資産除去債務</td></tr>
-<tr class="ra"><td>売買に当たる契約</td><td>(借) 仮払消費税［課税仕入］<br>(貸) <span class='u'>未払金［取引先：リース会社］</span></td></tr>
+<tr class="hd"><th style="width:30%">時点</th><th style="width:70%">仕訳例</th></tr>
+<tr class="ra"><td>決算</td><td>(借) <span class="k">リース負債［事業X］</span><br>(貸) <span class="k">リース負債（流動）［事業X］</span></td></tr>
+<tr class="ra"><td>翌期首</td><td>(借) <span class="k">リース負債（流動）［事業X］</span><br>(貸) <span class="k">リース負債［事業X］</span></td></tr>
 </table>
+<p class="note">台帳の残高は動かない。1年以内に支払う分は、リース台帳の支払の予定から出す</p>
 <p class="foot">リース仕訳セミナー</p>
-<aside>【0.5分（累計30.5分）】開始の伝票。第1回の取得に当たる。違いは、相手勘定が未払金ではなくリース負債になることと、そのリース負債も台帳と同期をとることで、開始の時点では使用権資産とリース負債の両方が①の対象になる。開始より前に支払ったリース料、つまり前払リース料や、原状回復の費用の見積り、つまり資産除去債務を使用権資産に含める場合は、その行が加わる。売買に当たる契約は、1部で見たとおり、仮払消費税［課税仕入］と、消費税の分の未払金の行が加わる。課税仕入れの対価はリース料総額で、使用権資産の額とは一致しない。この未払金は、相手のシステムとの照合の対象になる。</aside>
+<aside>【0.5分（累計35分）】流動への振替と振り戻しの伝票。決算書の流動・固定の表示のための振替。決算時に、その時点のリース負債の残高のうち1年以内に支払う分を、リース台帳の支払の予定から出してリース負債（流動）へ振り替え、決算書を作る。翌期首に振り戻し、残高の管理と期中の支払はリース負債で行う。第1回の振替は、台帳で資産の種類・セグメントを変更したときの付け替えだったが、流動への振替では台帳の残高は動かない。決算書の見せ方のための仕訳。振り戻しが漏れると、翌期のリース負債の残高が台帳と一致しなくなる。四半期など、決算のたびに同じ振替と振り戻しを作る。</aside>
 </section>
 
 </div>
-<nav class="nav"><a id="prev" href="22_voucher-types.html">◀ 前へ</a><span>23 / 31</span><a href="00_目次.html">目次</a><a id="next" href="24_payment.html">次へ ▶</a></nav>
+<nav class="nav"><a id="prev" href="25_dep.html">◀ 前へ</a><span>26 / 30</span><a href="00_目次.html">目次</a><a id="next" href="27_change.html">次へ ▶</a></nav>
 
 <script>
 function fit() {

@@ -1,6 +1,6 @@
 <!doctype html>
 <html lang="ja"><head><meta charset="utf-8">
-<title>15 消費税の行の分担 | リース仕訳セミナー</title>
+<title>29 短期リース・少額リース | リース仕訳セミナー</title>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@400;500;700&amp;display=swap">
 <style>
 * { margin: 0; }
@@ -21,7 +21,7 @@ x-shape[kind="arrow-down"] { clip-path: polygon(30% 0, 70% 0, 70% 60%, 100% 60%,
 .nav a:hover { background: #3C4447; }
 .nav .off { color: #5E6A6F; padding: 6px 16px; border: 1px solid #3C4447; border-radius: 8px; }
 </style>
-<style>body { counter-reset: page 14; }
+<style>body { counter-reset: page 28; }
 body { font-family: 'Noto Sans JP', 'Yu Gothic', Meiryo, Arial, sans-serif; color: #1E292E; }
 
 section { counter-increment: page; background: #F7F8F6; padding: 128px 128px 160px; display: flex; flex-direction: column; gap: 20px; }
@@ -124,22 +124,21 @@ h2 .lx { vertical-align: 8px; }
 </style>
 </head><body>
 <div class="stage">
-<section id="tax-lines" class="l1">
-<p class="eyebrow">1 リースの仕訳の要件｜会計上の区分と税務上の区分</p>
-<h2>消費税の行の分担</h2>
-<p class="lead">課税仕入の［税区分］を、課税仕入れの対価を金額に持つ行に付ける。分担の形によって、固定資産システムの行に付くことも、相手のシステムの行に付くこともある</p>
-<table class="tbl">
-<tr class="hd"><th style="width:20%">分担の形</th><th style="width:34%">オペレーティング（賃貸借）<br><span style="font-weight:400">支払の都度</span></th><th style="width:46%">ファイナンス（売買）<br><span style="font-weight:400">開始時にまとめて</span></th></tr>
-<tr class="ra"><td>債権・債務まで計上する</td><td>固定資産システムが、支払の伝票に仮払消費税［課税仕入］の行を作る</td><td>固定資産システムが、開始の伝票に (借) 仮払消費税［課税仕入］(貸) <span class="u">未払金</span> を作る。毎回の支払は、消費税の分を含めて未払金を減らす</td></tr>
-<tr class="ra"><td>仮勘定で相殺する</td><td>相手のシステムのリース料仮勘定［課税仕入］の行</td><td rowspan="2">開始時の仮払消費税と未払金は、固定資産システムが作ることも、相手のシステムが作ることもある。毎回の支払の行は、どちらのシステムも課税仕入にしない</td></tr>
-<tr class="ra"><td>費用を消し込む</td><td>相手のシステムの支払リース料［課税仕入］の行</td></tr>
+<section id="short" class="l2">
+<p class="eyebrow">3 リースに関係する伝票の種類</p>
+<h2>短期リース・少額リース</h2>
+<p class="lead">短期リース・少額リースの伝票は、リース料を支払の都度費用として計上し、ほかの費用と分けて集計できるようにする</p>
+<table class="tbl lg">
+<tr class="hd"><th style="width:30%">伝票</th><th style="width:70%">仕訳例</th></tr>
+<tr class="ra"><td>短期リース・少額リース</td><td>(借) <span class="o">賃借料［事業X・製造1課］</span>・仮払消費税［課税仕入］<br>(貸) <span class='u'>未払金［取引先：リース会社］</span></td></tr>
 </table>
+<p class="note">債権・債務まで計上する場合の例</p>
 <p class="foot">リース仕訳セミナー</p>
-<aside>【1.5分（累計21分）】消費税の行の分担。いま見たとおり、消費税を計上する時点は、ファイナンス（売買）は開始時にまとめて、オペレーティング（賃貸借）は支払の都度になる。これを、③で見た支払の分担の形と組み合わせる。課税仕入の［税区分］は、課税仕入れの対価を金額に持つ行に付くので、どちらのシステムの行に付くかは分担の形で決まる。オペレーティング（賃貸借）、つまり支払の都度の場合、債権・債務まで計上する形では、固定資産システムが支払の伝票に仮払消費税［課税仕入］の行を作る。仮勘定で相殺する形では相手のシステムのリース料仮勘定の行、費用を消し込む形では相手のシステムの支払リース料の行が課税仕入になり、固定資産システムの行は対象外。ファイナンス（売買）、つまり開始時にまとめる場合、債権・債務まで計上する形では、固定資産システムが開始の伝票に仮払消費税と未払金を作り、毎回の支払は消費税の分を含めて未払金を減らす。仮勘定で相殺する形と費用を消し込む形では、開始時の仮払消費税と未払金は、固定資産システムが作ることも、支払明細書を受けた相手のシステムが作ることもある。毎回の支払の行は、どちらのシステムも課税仕入にせず、消費税の分は開始時の未払金を減らす。照合の単位のそろえ方は第1回と同じ。次の2枚で、オペレーティングとファイナンスに分けて仕訳の例を見る。</aside>
+<aside>【1分（累計39分）】短期リース・少額リースの伝票。使用権資産とリース負債を計上しないので、①の台帳と同期をとる残高はない。②の費用の計上と、③の照合だけが関わる。費用は、資産を使う部門などのセグメントで計上する。勘定科目は、消し込む支払リース料と分けるため、賃借料などの例で示している。固定資産システムで作ることも、固定資産システムでは扱わず債権・債務管理システムで費用として計上することもある。相手のシステムで計上する場合も、使用権資産・リース負債を計上しないので、費用を消し込む形の消し込みはしない。税務上の区分は短期リース・少額リースでも契約の要件で決まるが、会計も支払の都度費用なので、法人税の組み替えはない。</aside>
 </section>
 
 </div>
-<nav class="nav"><a id="prev" href="14_vat-timing.html">◀ 前へ</a><span>15 / 31</span><a href="00_目次.html">目次</a><a id="next" href="16_vat-op.html">次へ ▶</a></nav>
+<nav class="nav"><a id="prev" href="28_end.html">◀ 前へ</a><span>29 / 30</span><a href="00_目次.html">目次</a><a id="next" href="30_closing.html">次へ ▶</a></nav>
 
 <script>
 function fit() {
